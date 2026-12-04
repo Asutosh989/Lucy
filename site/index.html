@@ -1,0 +1,1666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Lucy</title>
+<meta name="description" content="Our story so far — Mysore, Pune and now Bangalore — made with love for Lucy's 28th birthday, 3 December.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Dancing+Script:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0618; --bg2:#170b30; --plum:#2a0f45;
+  --gold:#f0cf7a; --gold2:#c99a3b; --gold3:#fff1c1;
+  --ruby:#a3173a; --ruby2:#6e0d27; --rose:#f2a7bf; --blush:#ffd9e4;
+  --marigold:#ff9f1c; --neon:#ff4f8b; --amber:#ffb347; --cyan:#6ee7ff;
+  --ivory:#fff7ea; --muted:#c9bcd9;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --display:'Cinzel','Times New Roman',serif;
+  --script:'Pinyon Script',cursive;
+  --hand:'Dancing Script',cursive;
+  --sans:'Montserrat',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{
+  background:radial-gradient(120% 80% at 50% 0%,#2b1150 0%,#130829 45%,var(--bg) 75%) fixed,var(--bg);
+  color:var(--ivory);font-family:var(--serif);font-size:18px;line-height:1.6;overflow-x:hidden;
+}
+body.locked{overflow:hidden;height:100vh}
+img{display:block;max-width:100%}
+img[data-p]{opacity:0;transition:opacity .7s ease}
+img[data-p][data-ok]{opacity:1}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+::selection{background:var(--ruby);color:var(--ivory)}
+
+#sky,#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#sky{z-index:0}
+#fx{z-index:60}
+main{position:relative;z-index:2}
+
+/* ---------- shared ---------- */
+.gold-text{
+  background:linear-gradient(100deg,#a8772a 0%,#f7e3a1 18%,#c99a3b 34%,#fff6d6 50%,#c99a3b 66%,#f7e3a1 82%,#a8772a 100%);
+  background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shine 5s linear infinite;
+}
+@keyframes shine{to{background-position:-200% center}}
+section{position:relative;padding:clamp(80px,12vw,160px) 16px}
+.wrap{max-width:1180px;margin:0 auto}
+.eyebrow{font-family:var(--sans);font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(40px,7vw,88px);line-height:1.02;margin:.25em 0 .2em}
+.h2 .script{font-family:var(--script);font-style:normal;font-weight:400;font-size:1.15em;padding:0 .12em}
+.lede{color:var(--muted);font-size:clamp(18px,2.2vw,22px);max-width:640px}
+.center{text-align:center}.center .lede{margin:0 auto}
+.ornament{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:18px auto 0}
+.ornament::before,.ornament::after{content:"";height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,var(--gold))}
+.ornament::after{transform:scaleX(-1)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;
+  color:#2a0f1c;background:linear-gradient(100deg,#c99a3b,#fff1c1,#c99a3b);background-size:200% auto;transition:background-position .6s,transform .2s;box-shadow:0 10px 30px rgba(240,207,122,.3)}
+.btn:hover{background-position:right center;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+
+/* "more memories to cherish" card (Bangalore) */
+.ph{position:relative;width:100%;height:100%;display:grid;place-items:center;text-align:center;padding:24px;overflow:hidden;
+  background:radial-gradient(circle at 50% 38%,rgba(240,207,122,.22),transparent 62%),linear-gradient(160deg,#3a1240,#1d0f38 55%,#0e0722)}
+.ph::before{content:"";position:absolute;inset:12px;border:1px solid rgba(240,207,122,.5);border-radius:14px;box-shadow:inset 0 0 50px rgba(240,207,122,.12)}
+.ph-in{position:relative;z-index:1}
+.ph-ico{font-size:50px;display:block;margin-bottom:10px;animation:bob 3s ease-in-out infinite;filter:drop-shadow(0 0 18px rgba(240,207,122,.5))}
+.ph b{display:block;font-family:var(--script);font-weight:400;font-size:clamp(36px,4vw,52px);line-height:1.1;padding:0 .2em}
+.ph small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose);margin-top:12px}
+.ph i{position:absolute;bottom:-24px;font-style:normal;color:rgba(242,167,191,.6);font-size:16px;animation:heartUp linear infinite;pointer-events:none}
+@keyframes heartUp{0%{transform:translateY(0) scale(.6) rotate(-10deg);opacity:0}15%{opacity:1}100%{transform:translateY(-640px) scale(1.2) rotate(10deg);opacity:0}}
+
+/* text-only story cards (moments without photos) */
+.tl-photo.tl-card{display:grid;place-items:center;text-align:center;cursor:default;aspect-ratio:4/3.6;position:relative;padding:30px;
+  background:radial-gradient(circle at 50% 35%,rgba(240,207,122,.2),transparent 60%),linear-gradient(155deg,#4a1238,#1d0b33 60%,#120822)}
+.tl-card::before{content:"";position:absolute;inset:12px;border:1px solid rgba(240,207,122,.45);border-radius:14px}
+.tl-card .ic{font-size:58px;display:block;animation:bob 3.4s ease-in-out infinite;filter:drop-shadow(0 0 18px rgba(240,207,122,.5))}
+.tl-card b{display:block;font-family:var(--script);font-weight:400;font-size:clamp(40px,4.4vw,60px);line-height:1.1;margin-top:10px;padding:0 .2em}
+.tl-card small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:var(--rose);margin-top:6px}
+
+/* ---------- gate ---------- */
+#gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;
+  background:radial-gradient(80% 60% at 50% 40%,#2d1152 0%,#0d0620 70%);overflow:hidden}
+#gate .gate-inner{display:flex;flex-direction:column;align-items:center;gap:34px;padding:16px;text-align:center}
+.gate-title{font-family:var(--script);font-size:clamp(44px,9vw,84px);line-height:1;padding:0 .2em}
+.gate-sub{font-family:var(--sans);font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--muted)}
+.envelope{position:relative;width:min(340px,82vw);aspect-ratio:1.5;cursor:pointer;perspective:900px;filter:drop-shadow(0 30px 50px rgba(0,0,0,.55));animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-1deg)}}
+.env-back{position:absolute;inset:0;background:linear-gradient(160deg,#8f1534,#5c0a22);border-radius:10px}
+.env-letter{position:absolute;z-index:1;left:7%;right:7%;top:8%;height:84%;background:linear-gradient(#fffaf0,#f6e8cc);border-radius:6px;
+  display:grid;place-items:center;color:#5b1a2c;font-family:var(--script);font-size:clamp(26px,6vw,40px);text-align:center;line-height:1.1;padding:10px}
+.env-front{position:absolute;inset:0;border-radius:10px;z-index:2;
+  background:
+   linear-gradient(to top right,#7a1030 49.6%,transparent 50%) left/50.2% 100% no-repeat,
+   linear-gradient(to top left,#7a1030 49.6%,transparent 50%) right/50.2% 100% no-repeat,
+   linear-gradient(to top,#8a1536 0 52%,transparent 52%)}
+.env-flap{position:absolute;left:0;right:0;top:0;height:58%;transform-origin:top;z-index:3;
+  background:linear-gradient(180deg,#a51d42,#7d1132);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:10px 10px 0 0}
+.env-seal{position:absolute;left:50%;top:58%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;z-index:4;
+  background:radial-gradient(circle at 35% 30%,#ffe9a8,#d2a443 45%,#8f6418 100%);
+  box-shadow:0 4px 14px rgba(0,0,0,.4),inset 0 0 0 4px rgba(120,80,10,.35);
+  display:grid;place-items:center;font-family:var(--script);font-size:36px;color:#6b430c;text-shadow:0 1px 0 rgba(255,240,200,.6)}
+.env-seal::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:1px solid rgba(240,207,122,.6);animation:ping 2s ease-out infinite}
+@keyframes ping{from{transform:scale(.8);opacity:1}to{transform:scale(1.6);opacity:0}}
+.tap{font-family:var(--sans);font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.gate-note{font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:#8d7fa3;text-transform:uppercase}
+
+/* ---------- hero ---------- */
+#hero{min-height:100vh;min-height:100svh;display:grid;align-items:center;padding-top:90px;padding-bottom:90px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,70px);align-items:center;position:relative;z-index:3}
+.hero-dates{font-family:var(--sans);font-size:12px;letter-spacing:.45em;color:var(--gold);text-transform:uppercase}
+.hb{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,68px);letter-spacing:.06em;line-height:1.05;margin-top:18px;perspective:600px}
+.hb .ch{display:inline-block;transform-origin:50% 100%}
+.hb .wd{display:inline-block;white-space:nowrap}
+.name-wrap{position:relative;margin:-.02em 0 0 -.04em}
+.name{font-family:var(--script);font-size:clamp(110px,19vw,250px);line-height:1.05;padding:.05em .25em .12em .05em;display:inline-block;filter:drop-shadow(0 0 30px rgba(240,207,122,.35))}
+.age-row{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:6px}
+.age{font-family:var(--display);font-weight:800;font-size:clamp(68px,10vw,128px);line-height:.9;color:transparent;-webkit-text-stroke:1.6px var(--gold);text-shadow:0 0 40px rgba(240,207,122,.45)}
+.age-label{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,30px);color:var(--blush);line-height:1.2}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:10px 20px;border:1px solid rgba(240,207,122,.45);border-radius:999px;
+  font-family:var(--sans);font-size:13px;letter-spacing:.12em;color:var(--gold3);background:rgba(240,207,122,.06);backdrop-filter:blur(6px)}
+.status b{font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums}
+.portrait{position:relative;justify-self:center;width:min(400px,80vw);aspect-ratio:3/4.1}
+.portrait .ring{position:absolute;left:-32.5%;width:165%;top:50%;margin-top:-82.5%;aspect-ratio:1;animation:spin 30s linear infinite;pointer-events:none}
+.portrait .ring text{font-family:var(--display);font-size:10px;letter-spacing:4.4px;fill:var(--gold);opacity:.85}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arch{position:absolute;inset:0;border-radius:999px 999px 26px 26px;overflow:hidden;cursor:zoom-in;
+  box-shadow:0 0 0 2px var(--gold),0 0 0 10px rgba(10,6,24,.9),0 0 0 11px rgba(240,207,122,.55),0 30px 80px rgba(0,0,0,.6),0 0 90px rgba(240,207,122,.25);will-change:transform}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transform:scale(1.04)}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,240,200,.28) 45%,transparent 60%);
+  background-size:250% 100%;animation:sheen 5s ease-in-out infinite;mix-blend-mode:screen}
+@keyframes sheen{0%,40%{background-position:120% 0}100%{background-position:-120% 0}}
+.sparkle{position:absolute;color:var(--gold3);font-size:20px;animation:twinkle 2.4s ease-in-out infinite;text-shadow:0 0 12px var(--gold)}
+@keyframes twinkle{0%,100%{transform:scale(.3) rotate(0);opacity:.2}50%{transform:scale(1.15) rotate(90deg);opacity:1}}
+.balloons{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.balloon{position:absolute;bottom:-260px;animation:rise linear infinite}
+.balloon .sway{animation:sway ease-in-out infinite alternate;transform-origin:50% 100%}
+@keyframes rise{to{transform:translateY(calc(-100vh - 420px))}}
+@keyframes sway{from{transform:rotate(-7deg) translateX(-10px)}to{transform:rotate(7deg) translateX(10px)}}
+.scroll-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;
+  font-family:var(--sans);font-size:10px;letter-spacing:.4em;color:var(--muted);text-transform:uppercase}
+.scroll-cue i{width:1px;height:46px;background:linear-gradient(var(--gold),transparent);animation:drip 2s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* ---------- ribbons ---------- */
+.ribbons{position:relative;height:190px;overflow:hidden;z-index:3;margin:-40px 0}
+.band{position:absolute;left:-10%;width:120%;top:50%;padding:14px 0;white-space:nowrap;overflow:hidden;font-family:var(--display);font-weight:600;font-size:clamp(16px,2.2vw,24px);letter-spacing:.3em}
+.band.a{transform:translateY(-50%) rotate(-4deg);background:linear-gradient(90deg,var(--ruby2),var(--ruby),var(--ruby2));color:var(--gold3);box-shadow:0 10px 40px rgba(163,23,58,.4)}
+.band.b{transform:translateY(-50%) rotate(3deg);background:linear-gradient(90deg,#b8872b,#f7e3a1,#c99a3b);color:#3a1220}
+.band .track{display:inline-block;animation:marquee 38s linear infinite}
+.band.b .track{animation-direction:reverse}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- alive ---------- */
+.counter-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:50px}
+.cbox{position:relative;padding:26px 10px 20px;border-radius:18px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(240,207,122,.22);overflow:hidden}
+.cbox::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 0 70%,var(--gold) 85%,transparent);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rot 6s linear infinite}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes rot{to{--a:360deg}}
+.cnum{font-family:var(--display);font-weight:600;font-size:clamp(18px,2.1vw,32px);font-variant-numeric:tabular-nums;line-height:1.1;white-space:nowrap}
+.clab{font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.orbit-row{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,70px);align-items:center;margin-top:80px;text-align:left}
+.orbit{width:min(340px,78vw);aspect-ratio:1}
+.orbit .tick{fill:rgba(240,207,122,.18);transition:fill .3s}
+.orbit .tick.on{fill:var(--gold);filter:drop-shadow(0 0 4px var(--gold))}
+.orbit .planet{animation:spin 7s linear infinite;transform-origin:170px 170px}
+.fun-facts{display:grid;gap:18px}
+.fact{display:flex;gap:18px;align-items:baseline;border-bottom:1px solid rgba(240,207,122,.15);padding-bottom:14px}
+.fact b{font-family:var(--display);font-weight:600;font-size:clamp(24px,3vw,34px);color:var(--gold);min-width:5ch;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fact span{color:var(--muted);font-size:19px}
+
+/* ---------- journey map ---------- */
+.journey-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,70px);align-items:center;margin-top:40px}
+#map{width:100%;height:auto;overflow:visible}
+#map .route{fill:none;stroke:url(#routeGrad);stroke-width:3.5;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(240,207,122,.7))}
+#map .route-ghost{fill:none;stroke:rgba(240,207,122,.14);stroke-width:3.5;stroke-linecap:round}
+#map .trip{fill:none;stroke:rgba(242,167,191,.65);stroke-width:1.6;stroke-dasharray:4 7;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-22}}
+#map .pin circle.core{fill:var(--gold3)}
+#map .pin circle.halo{fill:none;stroke:var(--gold);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:halo 2.4s ease-out infinite}
+#map .pin.trip-pin circle.core{fill:var(--rose)}
+#map .pin.trip-pin circle.halo{stroke:var(--rose)}
+@keyframes halo{from{transform:scale(.6);opacity:1}to{transform:scale(2.6);opacity:0}}
+#map text{font-family:var(--display);font-size:15px;letter-spacing:2px;fill:var(--ivory)}
+#map text.d{font-family:var(--sans);font-size:9.5px;letter-spacing:1.5px;fill:var(--gold)}
+#map text.t{font-family:var(--serif);font-style:italic;font-size:15px;letter-spacing:.5px;fill:var(--rose)}
+#map #marker{filter:drop-shadow(0 0 10px #ff4f8b)}
+.city-cards{display:grid;gap:16px;margin-top:28px}
+.city-card{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;padding:18px 20px;border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(240,207,122,.22)}
+.city-card .n{font-family:var(--display);font-weight:800;font-size:30px;line-height:1;color:transparent;-webkit-text-stroke:1px var(--gold)}
+.city-card b{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:.12em;display:block}
+.city-card small{font-family:var(--sans);font-size:10.5px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+.city-card p{color:var(--muted);font-size:18px;margin-top:6px;line-height:1.4}
+.trips-line{margin-top:18px;font-style:italic;color:var(--rose);font-size:19px}
+
+/* ---------- timeline / chapters ---------- */
+.timeline{position:relative;margin-top:70px;padding-bottom:20px}
+.tl-line{position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:rgba(240,207,122,.12)}
+.tl-fill{position:absolute;inset:0;background:linear-gradient(var(--gold3),var(--gold),var(--ruby));transform-origin:top;box-shadow:0 0 14px var(--gold)}
+.tl-city{position:relative;text-align:center;margin:10px 0 100px;z-index:2}
+.tl-city .inner{display:inline-block;padding:14px 40px;background:radial-gradient(closest-side,var(--bg) 70%,transparent)}
+.tl-city .big{font-family:var(--display);font-weight:800;font-size:clamp(44px,7.6vw,108px);line-height:1;letter-spacing:.08em;color:transparent;-webkit-text-stroke:1.2px rgba(240,207,122,.75);text-shadow:0 0 50px rgba(240,207,122,.25)}
+.tl-city .sub{font-family:var(--script);font-size:clamp(32px,4vw,48px);line-height:1.1;margin-top:-.15em;padding:0 .2em}
+.tl-city .range{margin-top:8px}
+.tl-item{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:center;margin-bottom:120px}
+.tl-item.right .tl-media{order:2}
+.tl-dot{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;border-radius:50%;background:var(--bg);border:2px solid var(--gold);box-shadow:0 0 0 6px rgba(240,207,122,.12),0 0 20px var(--gold);z-index:2}
+.tl-media{position:relative;min-width:0}
+.tl-text{min-width:0}
+.tl-photo{border-radius:20px;overflow:hidden;aspect-ratio:3/4;width:min(100%,420px);box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 1px rgba(240,207,122,.35);cursor:zoom-in}
+.tl-photo.ph-wrap{cursor:default}
+.tl-item.left .tl-photo{margin-left:auto}
+.tl-photo{position:relative}
+.tl-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.tl-photo:hover img{transform:scale(1.06)}
+.tl-inset{position:absolute;width:42%;bottom:-36px;padding:8px 8px 30px;background:#fffaf0;border-radius:4px;box-shadow:0 18px 40px rgba(0,0,0,.5);cursor:zoom-in}
+.tl-item.left .tl-inset{left:4%;transform:rotate(-6deg)}
+.tl-item.right .tl-inset{right:4%;transform:rotate(6deg)}
+.tl-inset img{aspect-ratio:1;object-fit:cover;width:100%}
+.tl-date{font-family:var(--display);font-size:12.5px;letter-spacing:.3em;color:var(--gold)}
+.tl-date span{color:var(--rose)}
+.tl-title{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(30px,3.6vw,46px);line-height:1.1;margin:10px 0 12px}
+.tl-text p{color:var(--muted);font-size:20px;max-width:460px}
+.tl-item.right .tl-text{text-align:right}
+.tl-item.right .tl-text p{margin-left:auto}
+.tl-more{font-family:var(--sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:22px}
+.tl-strip{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin;scrollbar-color:rgba(240,207,122,.4) transparent}
+.tl-item.right .tl-strip>:first-child{margin-left:auto}
+.tl-strip button{flex:0 0 66px;height:66px;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px rgba(240,207,122,.4);transition:transform .25s,box-shadow .25s}
+.tl-strip button:hover{transform:translateY(-4px) scale(1.06);box-shadow:0 0 0 2px var(--gold),0 8px 20px rgba(0,0,0,.4)}
+.tl-strip img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- wedding ---------- */
+#wedding{text-align:center;overflow:hidden;background:radial-gradient(60% 45% at 50% 55%,rgba(163,23,58,.28),transparent 70%)}
+.toran{position:absolute;top:0;left:0;right:0;height:10px;display:flex;justify-content:space-around;pointer-events:none;border-top:3px solid #c99a3b;box-shadow:0 2px 10px rgba(240,207,122,.4)}
+.toran i{position:relative;display:block;width:16px;height:var(--h);transform-origin:top;animation:toran ease-in-out infinite alternate;
+  background:radial-gradient(circle,var(--m1) 0 5.5px,var(--m2) 6px 7.5px,transparent 8px) 0 0/16px 15px repeat-y}
+.toran i::after{content:"";position:absolute;left:3px;bottom:-14px;width:10px;height:16px;border-radius:0 50% 50% 50%;transform:rotate(45deg);background:#3f8f3a}
+@keyframes toran{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.wed-grid{display:grid;grid-template-columns:.8fr 1.2fr .8fr;gap:clamp(18px,3vw,40px);align-items:center;margin-top:50px}
+.wed-main{position:relative;border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:2/3;cursor:zoom-in;
+  box-shadow:0 0 0 2px var(--gold),0 0 0 12px rgba(110,13,39,.9),0 0 0 14px var(--gold),0 0 0 15px rgba(10,6,24,.9),0 40px 90px rgba(0,0,0,.6),0 0 120px rgba(255,159,28,.35)}
+.wed-main img{width:100%;height:100%;object-fit:cover}
+.wed-side{border-radius:16px;overflow:hidden;aspect-ratio:2/3;cursor:zoom-in;box-shadow:0 0 0 1.5px rgba(240,207,122,.6),0 30px 60px rgba(0,0,0,.5)}
+.wed-side img{width:100%;height:100%;object-fit:cover}
+.wed-side.l{transform:rotate(-5deg) translateY(30px)}
+.wed-side.r{transform:rotate(5deg) translateY(30px)}
+.wed-date{font-family:var(--display);font-weight:600;letter-spacing:.4em;font-size:clamp(16px,2vw,22px);color:var(--gold);margin-top:110px}
+.wed-title{font-family:var(--script);font-size:clamp(64px,10vw,130px);line-height:1.05;padding:0 .2em}
+.wed-text{max-width:720px;margin:40px auto 0;font-size:clamp(20px,2.3vw,25px);line-height:1.6;color:var(--ivory)}
+.wed-text em{color:var(--gold3)}
+.wed-thanks{font-family:var(--hand);font-size:clamp(26px,3vw,36px);color:var(--blush);margin-top:26px}
+
+/* milestone ribbon on timeline photos */
+.ms{position:absolute;top:16px;left:16px;z-index:3;padding:8px 14px 8px 12px;border-radius:4px;font-family:var(--sans);font-weight:600;font-size:10px;letter-spacing:.3em;color:#3a1220;
+  background:linear-gradient(100deg,#c99a3b,#fff1c1,#c99a3b);background-size:200% auto;animation:shine 4s linear infinite;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+
+/* ---------- adventures ---------- */
+#getaways{overflow:hidden}
+.trip-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:30px}
+.trip-stats span{padding:10px 20px;border-radius:999px;border:1px solid rgba(240,207,122,.4);background:rgba(240,207,122,.06);font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold3)}
+.trip-stats b{font-family:var(--display);font-size:18px;color:var(--gold);margin-right:6px;letter-spacing:0}
+.trips-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 26px;margin-top:70px}
+.trip{position:relative;background:#fffaf0;color:#3d1d1d;border-radius:6px;padding:10px 10px 18px;cursor:zoom-in;transform:rotate(var(--r,0deg));
+  box-shadow:0 24px 50px rgba(0,0,0,.5);transition:transform .5s cubic-bezier(.3,1.4,.5,1),box-shadow .4s}
+.trip:hover{transform:rotate(0) translateY(-10px) scale(1.03);box-shadow:0 34px 70px rgba(0,0,0,.6),0 0 40px rgba(240,207,122,.2);z-index:3}
+.trip .pic{aspect-ratio:4/5;overflow:hidden;border-radius:3px}
+.trip .pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.trip:hover .pic img{transform:scale(1.08)}
+.trip .stamp{position:absolute;top:-18px;right:-14px;width:84px;height:84px;z-index:2;pointer-events:none}
+.trip .stamp-in{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;text-align:center;transform:rotate(var(--sr,-12deg));
+  border:2.5px dashed var(--sc);color:var(--sc);background:rgba(255,250,240,.95);box-shadow:0 0 0 4px rgba(255,250,240,.95),0 0 0 5.5px var(--sc),0 8px 16px rgba(0,0,0,.35);
+  font-family:var(--display);font-weight:600;font-size:8.5px;letter-spacing:.14em;line-height:1.25}
+.trip .stamp-in b{display:block;font-size:17px;letter-spacing:.04em;font-weight:800}
+.trip .no{font-family:var(--sans);font-size:9.5px;letter-spacing:.3em;color:#a3173a;margin-top:12px}
+.trip h4{font-family:var(--hand);font-weight:600;font-size:27px;line-height:1.1;color:#8a1536;margin-top:2px}
+.trip .when{font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8a6a4a;margin-top:2px}
+.trip p{font-style:italic;font-size:17px;line-height:1.35;color:#4a2a2a;margin-top:8px}
+.trip .cnt{font-family:var(--sans);font-size:9.5px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:#a3173a;margin-top:10px}
+.trips-coda{text-align:center;margin-top:80px;font-family:var(--hand);font-size:clamp(26px,3.2vw,38px);color:var(--blush)}
+#map .tdot{cursor:pointer}
+#map .tdot circle.core{fill:var(--rose)}
+#map .tdot circle.halo{fill:none;stroke:var(--rose);stroke-width:1.2;transform-box:fill-box;transform-origin:center;animation:halo 2.8s ease-out infinite}
+#map .tdot:hover circle.core{fill:#fff}
+#map .legend{font-family:var(--sans);font-size:10px;letter-spacing:2px;fill:var(--muted)}
+
+/* ---------- late-night rides ---------- */
+#rides{overflow:hidden;background:linear-gradient(180deg,transparent,#07040f 12%,#0b0619 50%,#07040f 88%,transparent)}
+.road{position:absolute;left:0;right:0;bottom:0;height:62%;overflow:hidden;perspective:420px;perspective-origin:50% 0;pointer-events:none;opacity:.6;
+  -webkit-mask:linear-gradient(transparent,#000 30%,#000 80%,transparent);mask:linear-gradient(transparent,#000 30%,#000 80%,transparent)}
+.road .plane{position:absolute;left:50%;top:0;width:900px;height:1600px;margin-left:-450px;transform:rotateX(72deg);transform-origin:50% 0;
+  background:linear-gradient(90deg,transparent 0 6%,rgba(255,179,71,.45) 6% 6.6%,#120a24 6.6% 93.4%,rgba(255,179,71,.45) 93.4% 94%,transparent 94%)}
+.road .plane::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:10px;margin-left:-5px;
+  background:repeating-linear-gradient(to bottom,#fff1c1 0 70px,transparent 70px 160px);animation:lane .45s linear infinite;box-shadow:0 0 12px rgba(255,241,193,.5)}
+@keyframes lane{to{background-position:0 160px}}
+.lamp{position:absolute;top:2%;left:50%;width:8px;height:8px;border-radius:50%;background:#ffd38a;box-shadow:0 0 18px 8px rgba(255,180,80,.55);opacity:0;animation:lampL 2.6s linear infinite}
+.lamp.r{animation-name:lampR}
+@keyframes lampL{0%{transform:translate(0,0) scale(.2);opacity:0}15%{opacity:1}100%{transform:translate(-62vw,55vh) scale(3.2);opacity:0}}
+@keyframes lampR{0%{transform:translate(0,0) scale(.2);opacity:0}15%{opacity:1}100%{transform:translate(62vw,55vh) scale(3.2);opacity:0}}
+.rides-head{position:relative;z-index:2}
+.neon{font-family:var(--script);font-weight:400;font-size:clamp(70px,12vw,150px);line-height:1.05;color:#ffe6f0;padding:0 .2em;
+  text-shadow:0 0 5px #fff,0 0 14px #ff7aa8,0 0 32px var(--neon),0 0 70px var(--neon),0 0 120px rgba(255,79,139,.6);animation:neon 5s infinite}
+@keyframes neon{0%,17%,21%,24%,52%,56%,100%{opacity:1}19%,23%,54%{opacity:.45}}
+.neon-sub{font-family:var(--display);letter-spacing:.35em;font-size:clamp(13px,1.6vw,17px);color:var(--amber);text-shadow:0 0 12px rgba(255,179,71,.8);margin-top:4px}
+.rides-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);margin-top:70px}
+.ride-col h3{font-family:var(--display);font-weight:600;font-size:clamp(20px,2.4vw,28px);letter-spacing:.25em;margin-bottom:24px;text-align:center}
+.ride-col h3 span{font-family:var(--script);font-weight:400;letter-spacing:0;font-size:1.6em;color:var(--amber);text-shadow:0 0 18px rgba(255,179,71,.7);margin-right:.1em}
+.ride-col:nth-child(2) h3 span{color:#ff7aa8;text-shadow:0 0 18px rgba(255,79,139,.7)}
+.ride-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ride{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;cursor:zoom-in;transform:rotate(var(--r,0deg));transition:transform .5s cubic-bezier(.3,1.4,.5,1);
+  box-shadow:0 0 0 1.5px var(--c),0 0 26px var(--c),0 20px 40px rgba(0,0,0,.6)}
+.ride:hover{transform:rotate(0) scale(1.04);z-index:2}
+.ride img{width:100%;height:100%;object-fit:cover;filter:saturate(1.15) contrast(1.05)}
+.ride figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 12px 12px;background:linear-gradient(transparent,rgba(5,2,12,.92));font-style:italic;font-size:17px;line-height:1.2}
+.rides-coda{position:relative;z-index:2;text-align:center;margin-top:70px;font-family:var(--hand);font-size:clamp(26px,3.2vw,38px);color:var(--blush)}
+
+/* ---------- banner ---------- */
+.banner{position:relative;height:min(92vh,820px);overflow:hidden;padding:0;display:grid;place-items:center}
+.banner img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;object-position:50% 60%;cursor:zoom-in}
+.banner::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,rgba(10,6,24,.15) 25%,rgba(10,6,24,.25) 65%,var(--bg) 100%)}
+.banner-text{position:relative;z-index:2;text-align:center;padding:0 16px;max-width:900px;pointer-events:none}
+.banner-text .q{font-family:var(--serif);font-style:italic;font-size:clamp(30px,5vw,64px);line-height:1.15;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.banner-text .q .w{display:inline-block}
+
+/* ---------- grace ---------- */
+#grace{padding:0;overflow:hidden}
+.h-pin{height:100vh;height:100svh;display:flex;align-items:center}
+.h-track{display:flex;gap:clamp(20px,3vw,44px);padding:0 8vw;align-items:center;will-change:transform}
+.h-intro{flex:0 0 min(520px,80vw)}
+.h-card{position:relative;flex:0 0 auto;height:min(68vh,580px);aspect-ratio:3/4;border-radius:22px;overflow:hidden;cursor:zoom-in;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1px rgba(240,207,122,.4)}
+.h-card:nth-child(odd){transform:translateY(-4vh)}
+.h-card:nth-child(even){transform:translateY(4vh)}
+.h-card img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease}
+.h-card:hover img{transform:scale(1.07)}
+.h-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 20px;background:linear-gradient(transparent,rgba(10,6,24,.92))}
+.h-card .num{font-family:var(--display);font-size:12px;letter-spacing:.3em;color:var(--gold)}
+.h-card .cap{font-family:var(--serif);font-style:italic;font-size:28px;line-height:1.15}
+.h-outro{flex:0 0 min(420px,70vw);font-family:var(--script);font-size:clamp(48px,6vw,80px);line-height:1.1;padding-right:6vw}
+
+/* ---------- birthdays ---------- */
+.bday-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:70px;align-items:end}
+.bday{background:#fffaf0;padding:14px 14px 70px;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.55);position:relative;color:#3d1d1d}
+.bday:nth-child(1){transform:rotate(-4deg)}
+.bday:nth-child(2){transform:rotate(2deg) translateY(-20px)}
+.bday:nth-child(3){transform:rotate(-1.5deg)}
+.bday .pic{aspect-ratio:4/5;overflow:hidden;border-radius:2px;cursor:zoom-in}
+.bday .pic img{width:100%;height:100%;object-fit:cover}
+.bday .pic.ph-wrap{cursor:default}
+.bday .lbl{position:absolute;left:0;right:0;bottom:14px;text-align:center}
+.bday .lbl b{display:block;font-family:var(--hand);font-size:30px;line-height:1;color:#8a1536}
+.bday .lbl small{font-family:var(--sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:#8a6a4a}
+.bday .badge{position:absolute;top:-22px;right:-18px;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;text-align:center;line-height:1;z-index:2;
+  font-family:var(--display);font-weight:800;font-size:24px;color:#3a1220;background:radial-gradient(circle at 35% 30%,#fff6d6,#e9c46a 50%,#a8772a);box-shadow:0 10px 20px rgba(0,0,0,.4)}
+.bday .badge small{display:block;font-size:8px;letter-spacing:.15em;margin-top:2px}
+.bday::before{content:"";position:absolute;top:-12px;left:50%;width:100px;height:26px;margin-left:-50px;background:rgba(242,167,191,.65);transform:rotate(-3deg);z-index:2}
+
+/* ---------- carousel ---------- */
+.stage{position:relative;height:700px;perspective:1600px;margin-top:40px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.stage:active{cursor:grabbing}
+.ring3d{position:absolute;left:50%;top:50%;transform-style:preserve-3d}
+.card3d{position:absolute;left:0;top:0;border-radius:14px;overflow:hidden;backface-visibility:visible;box-shadow:0 0 0 1.5px rgba(240,207,122,.7),0 20px 40px rgba(0,0,0,.5)}
+.card3d img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.stage-hint{font-family:var(--sans);font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:var(--muted);text-align:center;margin-top:10px}
+
+/* ---------- cake ---------- */
+#cake{text-align:center;overflow:hidden}
+#cake .spot{position:absolute;left:50%;top:48%;width:900px;height:900px;margin:-450px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,110,.22),transparent 60%);transition:opacity 1.2s;pointer-events:none}
+#cake.out .spot{opacity:.15}
+.cake-wrap{position:relative;width:320px;height:400px;margin:70px auto 0;transform-origin:50% 100%}
+.plate{position:absolute;left:-30px;right:-30px;bottom:0;height:46px;border-radius:50%;background:radial-gradient(ellipse at 50% 35%,#fff,#d8cbe0 60%,#8d7fa3);box-shadow:0 20px 40px rgba(0,0,0,.6)}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:0 0 18px 18px/0 0 14px 14px}
+.tier::before{content:"";position:absolute;left:0;right:0;top:-14px;height:28px;border-radius:50%;background:inherit;filter:brightness(1.18)}
+.tier svg{position:absolute;left:0;top:0;width:100%;height:40px;overflow:visible}
+.t1{bottom:20px;width:300px;height:110px;background:linear-gradient(90deg,#5c0a22,#a3173a 30%,#c8325a 50%,#a3173a 70%,#5c0a22)}
+.t1 .band2{position:absolute;left:0;right:0;bottom:22px;height:14px;background:linear-gradient(90deg,#8a6418,#f7e3a1,#c99a3b,#f7e3a1,#8a6418)}
+.t2{bottom:130px;width:230px;height:92px;background:linear-gradient(90deg,#b8708a,#f5b8cb 40%,#ffd9e4 50%,#f5b8cb 60%,#b8708a)}
+.t3{bottom:222px;width:160px;height:74px;background:linear-gradient(90deg,#c9b89a,#fff7ea 45%,#fffdf6 50%,#fff7ea 55%,#c9b89a)}
+.dots{position:absolute;inset:18px 10px 8px;background-image:radial-gradient(circle,var(--gold) 2px,transparent 2.6px);background-size:22px 18px;opacity:.85}
+.candles{position:absolute;left:50%;bottom:290px;transform:translateX(-50%);display:flex;gap:6px;align-items:flex-end}
+.candle{position:relative;font-family:var(--display);font-weight:800;font-size:78px;line-height:.8;cursor:pointer;
+  background:repeating-linear-gradient(135deg,#fff1c1 0 8px,#f2a7bf 8px 16px);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px #c99a3b;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+.wick{position:absolute;left:50%;top:-14px;width:2px;height:14px;margin-left:-1px;background:#3a2a1a}
+.flame{position:absolute;left:50%;top:-50px;width:18px;height:36px;margin-left:-9px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+  background:radial-gradient(ellipse at 50% 75%,#fff 0 18%,#ffe9a0 30%,#ffb340 55%,rgba(255,90,30,.7) 75%,transparent 80%);
+  transform-origin:50% 90%;animation:flicker .12s ease-in-out infinite alternate;transition:opacity .4s,transform .4s;filter:drop-shadow(0 0 10px #ffb340) drop-shadow(0 0 26px rgba(255,160,60,.7))}
+.flame::after{content:"";position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px;border-radius:50%;background:radial-gradient(circle,rgba(255,190,90,.35),transparent 65%);animation:glow 1.6s ease-in-out infinite alternate}
+@keyframes flicker{from{transform:rotate(-3deg) scaleY(1)}to{transform:rotate(3deg) scaleY(1.08) scaleX(.94)}}
+@keyframes glow{to{transform:scale(1.2);opacity:.7}}
+.candle.out .flame{opacity:0;transform:scale(.2) translateY(10px);animation:none}
+.smoke{position:absolute;left:50%;top:-30px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:rgba(220,210,230,.5);filter:blur(4px);animation:smoke 2.4s ease-out forwards;pointer-events:none}
+@keyframes smoke{to{transform:translate(var(--dx,10px),-140px) scale(5);opacity:0}}
+.cake-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:50px}
+.wish-msg{font-family:var(--script);font-size:clamp(46px,7vw,90px);line-height:1.1;margin-top:40px;min-height:1.2em;opacity:0}
+.mic-meter{height:4px;width:200px;margin:18px auto 0;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden;opacity:0;transition:opacity .4s}
+.mic-meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--ruby))}
+
+/* ---------- finale ---------- */
+#finale{min-height:90vh;display:grid;place-items:center;text-align:center}
+.finale-name{font-family:var(--script);font-size:clamp(90px,17vw,220px);line-height:1;padding:.05em .3em .15em}
+.heart{width:90px;margin:20px auto;animation:beat 1.2s ease-in-out infinite;filter:drop-shadow(0 0 24px rgba(163,23,58,.8))}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}45%{transform:scale(1.12)}}
+.sign{font-family:var(--hand);font-size:30px;color:var(--blush);margin-top:24px}
+.job-card{display:inline-block;margin:34px auto 0;padding:18px 30px;border-radius:18px;border:1px solid rgba(110,231,255,.45);background:rgba(110,231,255,.06);box-shadow:0 0 40px rgba(110,231,255,.15)}
+.job-card b{display:block;font-family:var(--display);font-weight:600;letter-spacing:.2em;font-size:14px;color:var(--cyan)}
+.job-card span{font-style:italic;font-size:21px}
+footer{position:relative;z-index:2;text-align:center;padding:30px 16px 50px;font-family:var(--sans);font-size:11px;letter-spacing:.3em;color:#7e7194;text-transform:uppercase}
+
+/* ---------- chrome ---------- */
+#progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);z-index:90;background:linear-gradient(90deg,var(--ruby),var(--gold),var(--gold3));box-shadow:0 0 12px var(--gold)}
+#music{position:fixed;right:18px;bottom:18px;z-index:95;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:rgba(23,11,48,.75);backdrop-filter:blur(8px);box-shadow:0 0 0 1px rgba(240,207,122,.6),0 10px 30px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .6s}
+#music.show{opacity:1;pointer-events:auto}
+#music .bars{display:flex;gap:3px;align-items:flex-end;height:20px}
+#music .bars i{width:3px;background:var(--gold);border-radius:2px;height:30%;animation:eq 1s ease-in-out infinite}
+#music .bars i:nth-child(2){animation-delay:-.4s}#music .bars i:nth-child(3){animation-delay:-.7s}#music .bars i:nth-child(4){animation-delay:-.2s}
+#music.muted .bars i{animation:none;height:15%}
+@keyframes eq{50%{height:100%}}
+.cursor-spark{position:fixed;pointer-events:none;z-index:99;color:var(--gold3);font-size:14px;text-shadow:0 0 8px var(--gold);animation:spark .9s ease-out forwards}
+@keyframes spark{to{transform:translate(var(--dx),var(--dy)) scale(0) rotate(180deg);opacity:0}}
+
+/* ---------- lightbox ---------- */
+#lb{position:fixed;inset:0;z-index:120;display:none;place-items:center;background:rgba(8,4,20,.94);backdrop-filter:blur(10px)}
+#lb.open{display:grid}
+#lb figure{display:flex;flex-direction:column;align-items:center;gap:16px;padding:16px}
+#lb img{max-width:min(92vw,1100px);max-height:80vh;border-radius:12px;box-shadow:0 0 0 1px rgba(240,207,122,.5),0 40px 90px rgba(0,0,0,.7)}
+#lb figcaption{font-family:var(--serif);font-style:italic;font-size:24px;text-align:center;padding:0 50px}
+#lb figcaption small{display:block;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.lb-btn{position:absolute;top:50%;width:52px;height:52px;margin-top:-26px;border-radius:50%;font-size:26px;color:var(--gold);background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(240,207,122,.4);z-index:2}
+.lb-prev{left:16px}.lb-next{right:16px}
+.lb-close{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;font-size:22px;color:var(--gold);box-shadow:inset 0 0 0 1px rgba(240,207,122,.4);z-index:2}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .trips-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .counter-grid{grid-template-columns:repeat(3,1fr)}
+  .journey-grid{grid-template-columns:minmax(0,1fr)}
+  #map{max-width:560px;margin:0 auto;display:block}
+}
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .portrait{order:-1;width:min(270px,64vw);margin-bottom:20px}
+  .portrait .ring{left:-20%;width:140%;margin-top:-70%}
+  .age-row{justify-content:center}
+  .name-wrap{margin:0}
+  .counter-grid{grid-template-columns:repeat(2,1fr)}
+  .counter-grid .cbox:first-child{grid-column:span 2}
+  .orbit-row{grid-template-columns:1fr;justify-items:center}
+  .tl-line{left:22px}
+  .tl-dot{left:22px;top:40px}
+  .tl-city{text-align:left;padding-left:40px;margin-bottom:70px}
+  .tl-city .inner{padding:10px 0;background:none}
+  .tl-city .big{font-size:clamp(22px,calc((100vw - 70px) / 9.5),46px);letter-spacing:.04em}
+  .tl-item{grid-template-columns:minmax(0,1fr);gap:26px;padding-left:52px;margin-bottom:100px}
+  .tl-item.right .tl-media{order:0}
+  .tl-item.right .tl-text{text-align:left}
+  .tl-item.right .tl-text p{margin-left:0}
+  .tl-item.right .tl-strip>:first-child{margin-left:0}
+  .tl-photo,.tl-item.left .tl-photo{margin-left:0;width:100%}
+  .tl-item.right .tl-inset{right:auto;left:4%;transform:rotate(-6deg)}
+  .wed-date{margin-top:150px}
+  .wed-grid{grid-template-columns:1fr 1fr}
+  .wed-main{grid-column:1/-1;order:-1;width:min(100%,360px);margin:0 auto}
+  .wed-side.l,.wed-side.r{transform:none}
+  .rides-grid{grid-template-columns:1fr}
+  .trips-grid{grid-template-columns:minmax(0,1fr);gap:30px;margin-top:50px}
+  .trip{display:grid;grid-template-columns:42% minmax(0,1fr);gap:14px;align-items:center;padding:10px}
+  .trip .pic{aspect-ratio:3/4}
+  .trip .stamp{width:64px;height:64px;top:-14px;right:-8px}
+  .trip .stamp-in{font-size:7px}.trip .stamp-in b{font-size:13px}
+  .trip .no{margin-top:0}
+  .trip h4{font-size:24px}
+  .trip p{font-size:15.5px}
+  .ride-cards{gap:12px}
+  .bday-grid{grid-template-columns:1fr;max-width:330px;margin-left:auto;margin-right:auto;gap:50px}
+  .bday:nth-child(2){transform:rotate(2deg)}
+  .stage{height:480px;perspective:1100px}
+  .h-card{height:min(60vh,480px)}
+  .ribbons{height:150px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important}
+  .balloons,.road{display:none}
+}
+</style>
+</head>
+<body class="locked">
+
+<canvas id="sky"></canvas>
+<canvas id="fx"></canvas>
+<div id="progress"></div>
+
+<!-- ============ GATE ============ -->
+<div id="gate">
+  <div class="gate-inner">
+    <div class="gate-sub">3 December · A surprise for</div>
+    <div class="gate-title gold-text" data-name>Lucy</div>
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open your surprise">
+      <div class="env-back"></div>
+      <div class="env-letter">Happy<br>Birthday ♡</div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal" data-initial>L</div>
+    </div>
+    <div class="tap">Tap to open</div>
+    <div class="gate-note">🔊 Sound on, for the full magic</div>
+  </div>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="hero">
+  <div class="balloons" id="balloons"></div>
+  <div class="wrap" style="width:100%">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-dates" id="heroDates">03 · 12 · 1998 &nbsp;✦&nbsp; 03 · 12 · 2026</div>
+        <h1 class="hb" id="hb">Happy Birthday</h1>
+        <div class="name-wrap"><span class="name gold-text" id="heroName" data-name>Lucy</span></div>
+        <div class="age-row">
+          <div class="age" id="ageNum">28</div>
+          <div class="age-label" id="ageLabel">years of being<br>wonderfully you</div>
+        </div>
+        <div class="status" id="status">✦ <span id="statusText">It's your day</span></div>
+      </div>
+      <div class="portrait" id="portrait">
+        <svg class="ring" viewBox="0 0 300 300" aria-hidden="true">
+          <defs><path id="circ" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs>
+          <text><textPath href="#circ" id="ringText">HAPPY BIRTHDAY ✦ LUCY ✦ 3 DECEMBER ✦</textPath></text>
+        </svg>
+        <div class="arch" id="arch" data-photo="20261118_104409"><img src="data:," data-p="20261118_104409" alt="Lucy in a gold silk saree, smiling"></div>
+        <span class="sparkle" style="left:-6%;top:12%">✦</span>
+        <span class="sparkle" style="right:-4%;top:30%;animation-delay:-.8s">✧</span>
+        <span class="sparkle" style="left:4%;bottom:6%;animation-delay:-1.4s;font-size:26px">✦</span>
+        <span class="sparkle" style="right:8%;bottom:-4%;animation-delay:-2s">✧</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll<i></i></div>
+</section>
+
+<div class="ribbons" aria-hidden="true">
+  <div class="band a"><div class="track" id="bandA"></div></div>
+  <div class="band b"><div class="track" id="bandB"></div></div>
+</div>
+
+<!-- ============ ALIVE ============ -->
+<section id="alive">
+  <div class="wrap center">
+    <div class="eyebrow reveal">Since 3 December 1998</div>
+    <h2 class="h2 reveal">The world has been <span class="script gold-text">brighter</span> for</h2>
+    <div class="ornament reveal">✦</div>
+    <div class="counter-grid" id="counter">
+      <div class="cbox reveal"><div class="cnum gold-text" data-k="years">0</div><div class="clab">Years</div></div>
+      <div class="cbox reveal"><div class="cnum gold-text" data-k="days">0</div><div class="clab">Days</div></div>
+      <div class="cbox reveal"><div class="cnum gold-text" data-k="hours">0</div><div class="clab">Hours</div></div>
+      <div class="cbox reveal"><div class="cnum gold-text" data-k="minutes">0</div><div class="clab">Minutes</div></div>
+      <div class="cbox reveal"><div class="cnum gold-text" data-k="seconds">0</div><div class="clab">Seconds</div></div>
+    </div>
+    <div class="orbit-row">
+      <svg class="orbit reveal" id="orbit" viewBox="0 0 340 340" aria-label="28 trips around the sun">
+        <defs>
+          <radialGradient id="sun"><stop offset="0" stop-color="#fff6d6"/><stop offset=".5" stop-color="#f0cf7a"/><stop offset="1" stop-color="#c99a3b" stop-opacity="0"/></radialGradient>
+          <radialGradient id="earth"><stop offset="0" stop-color="#ffd9e4"/><stop offset="1" stop-color="#a3173a"/></radialGradient>
+        </defs>
+        <circle cx="170" cy="170" r="128" fill="none" stroke="rgba(240,207,122,.25)" stroke-dasharray="2 6"/>
+        <g id="ticks"></g>
+        <circle cx="170" cy="170" r="52" fill="url(#sun)"/>
+        <circle cx="170" cy="170" r="24" fill="#fff1c1"/>
+        <text x="170" y="178" text-anchor="middle" font-family="Cinzel" font-weight="800" font-size="22" fill="#6b430c" id="sunAge">28</text>
+        <g class="planet"><circle cx="298" cy="170" r="11" fill="url(#earth)"/><circle cx="298" cy="170" r="18" fill="none" stroke="rgba(242,167,191,.5)"/></g>
+      </svg>
+      <div>
+        <div class="eyebrow reveal">By the numbers</div>
+        <h3 class="h2 reveal" style="font-size:clamp(34px,4.5vw,56px)"><span id="trips">28</span> trips around the sun</h3>
+        <div class="fun-facts">
+          <div class="fact reveal"><b id="married">—</b><span>days as husband and wife, and I'd choose every one again</span></div>
+          <div class="fact reveal"><b>3</b><span>cities we've called home: Mysore, Pune and now Bangalore</span></div>
+          <div class="fact reveal"><b id="tripCount">—</b><span>getaways together, from Andaman's beaches to Manali's snow</span></div>
+          <div class="fact reveal"><b id="sunrises">—</b><span>sunrises, and you outshone every one</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY MAP ============ -->
+<section id="journey">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow reveal">Three cities, one us</div>
+      <h2 class="h2 reveal">Our <span class="script gold-text">journey</span> so far</h2>
+    </div>
+    <div class="journey-grid">
+      <svg id="map" viewBox="40 30 700 650" aria-label="Map of our journey: from Bhubaneswar to Mysore, Pune and Bangalore, with every trip along the way">
+        <defs>
+          <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="rgba(240,207,122,.16)"/></pattern>
+          <linearGradient id="routeGrad" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c1"/><stop offset=".5" stop-color="#f0cf7a"/><stop offset="1" stop-color="#f2a7bf"/></linearGradient>
+          <radialGradient id="mk"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#ff7aa8"/><stop offset="1" stop-color="#ff4f8b" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect x="40" y="30" width="700" height="650" fill="url(#dots)" rx="30"/>
+        <path class="route-ghost" d="M454,359 C 400,470 290,560 205,557 C 110,520 80,450 137,402 C 220,420 280,480 232,541"/>
+        <path class="route" id="route" d="M454,359 C 400,470 290,560 205,557 C 110,520 80,450 137,402 C 220,420 280,480 232,541"/>
+        <g id="tripDots"></g>
+        <g class="pin" data-pin><circle class="halo" cx="454" cy="359" r="10"/><circle class="core" cx="454" cy="359" r="7"/><text x="472" y="352">BHUBANESWAR</text><text class="d" x="472" y="336">2024 · WHERE IT BEGAN</text></g>
+        <g class="pin" data-pin><circle class="halo" cx="205" cy="557" r="10"/><circle class="core" cx="205" cy="557" r="7"/><text x="176" y="600" text-anchor="end">MYSORE</text><text class="d" x="176" y="616" text-anchor="end">NOV 2024 – MAY 2025</text></g>
+        <g class="pin" data-pin><circle class="halo" cx="137" cy="402" r="10"/><circle class="core" cx="137" cy="402" r="7"/><text x="160" y="390">PUNE</text><text class="d" x="160" y="374">JUN 2025 – NOV 2026</text></g>
+        <g class="pin" data-pin><circle class="halo" cx="232" cy="541" r="10"/><circle class="core" cx="232" cy="541" r="7"/><text x="254" y="534">BANGALORE</text><text class="d" x="254" y="518">NOV 2026 →  HOME</text></g>
+        <g id="marker"><circle r="16" fill="url(#mk)"/><path d="M0 4.5 -1 3.6C-4.6 .4-7 -1.8-7 -4.4-7 -6.6-5.3 -8.2-3.2 -8.2-2 -8.2-.8 -7.6 0 -6.7.8 -7.6 2 -8.2 3.2 -8.2 5.3 -8.2 7 -6.6 7 -4.4 7 -1.8 4.6 .4 1 3.6z" fill="#fff"/></g>
+        <g><circle cx="470" cy="160" r="6" fill="#fff1c1"/><text class="legend" x="484" y="164">HOMES</text><circle cx="470" cy="186" r="4.5" fill="#f2a7bf"/><text class="legend" x="484" y="190">GETAWAYS · TAP ONE</text></g>
+      </svg>
+      <div>
+        <p class="lede reveal" id="mapLede">Two years, three homes, a little red car, one very good dog, and more getaways than I ever imagined. Every move was easier because you were right beside me.</p>
+        <div class="city-cards">
+          <div class="city-card reveal"><span class="n">01</span><div><b>MYSORE</b><small>24 Nov 2024 – 15 May 2025</small><p>Where I came to know you, our first home, our first car, our first Valentine's and our first late-night rides.</p></div></div>
+          <div class="city-card reveal"><span class="n">02</span><div><b>PUNE</b><small>1 Jun 2025 – 27 Nov 2026</small><p>Clover, our first anniversary, two Diwalis, a home of our own, and that midnight dash to Nariman Point.</p></div></div>
+          <div class="city-card reveal"><span class="n">03</span><div><b>BANGALORE</b><small>28 Nov 2026 → forever-ish</small><p>A brand-new home, and on 3 December, your brand-new job.</p></div></div>
+        </div>
+        <p class="trips-line reveal" id="tripsLine"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY part 1 ============ -->
+<section id="story">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow reveal">Chapter by chapter</div>
+      <h2 class="h2 reveal">How we <span class="script gold-text">got here</span></h2>
+      <p class="lede reveal">Tap any photo to see it up close. The little thumbnails hold more from each chapter.</p>
+    </div>
+    <div class="timeline" id="tlA"><div class="tl-line"><div class="tl-fill"></div></div></div>
+  </div>
+</section>
+
+<!-- ============ WEDDING ============ -->
+<section id="wedding">
+  <div class="toran" id="toran" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="wed-date reveal">24 · 11 · 2024</div>
+    <div class="wed-title gold-text reveal">The day you chose me</div>
+    <div class="wed-grid">
+      <div class="wed-side l reveal" data-photo="ARPG3480"><img src="data:," data-p="ARPG3480" data-t alt="The two of us laughing on stone steps"></div>
+      <div class="wed-main reveal" data-photo="ARPG9657"><img src="data:," data-p="ARPG9657" alt="Our wedding day, in garlands and crowns"></div>
+      <div class="wed-side r reveal" data-photo="ARPG3533"><img src="data:," data-p="ARPG3533" data-t alt="Forehead to forehead, her blue gown flowing"></div>
+    </div>
+    <div class="wed-text reveal" id="wedText"></div>
+    <div class="wed-thanks reveal" id="wedThanks"></div>
+  </div>
+</section>
+
+<!-- ============ STORY part 2 ============ -->
+<section id="story2" style="padding-top:40px">
+  <div class="wrap">
+    <div class="timeline" id="tlB" style="margin-top:0"><div class="tl-line"><div class="tl-fill"></div></div></div>
+  </div>
+</section>
+
+<!-- ============ ADVENTURES ============ -->
+<section id="getaways">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow reveal">Stamped with love</div>
+      <h2 class="h2 reveal">Every road, <span class="script gold-text">with you</span></h2>
+      <p class="lede reveal">Beaches, hills, snow, sunflower fields and long drives in our little red car. Tap any postcard to open the whole trip.</p>
+      <div class="trip-stats reveal" id="tripStats"></div>
+    </div>
+    <div class="trips-grid" id="tripsGrid"></div>
+    <p class="trips-coda reveal">And Bangalore has a whole new map waiting for us. ✦</p>
+  </div>
+</section>
+
+<!-- ============ LATE-NIGHT RIDES ============ -->
+<section id="rides">
+  <div class="road" aria-hidden="true">
+    <div class="plane"></div>
+    <i class="lamp"></i><i class="lamp r" style="animation-delay:-.6s"></i><i class="lamp" style="animation-delay:-1.3s"></i><i class="lamp r" style="animation-delay:-1.9s"></i>
+  </div>
+  <div class="wrap">
+    <div class="rides-head center">
+      <div class="eyebrow reveal">After dark</div>
+      <div class="neon reveal">Late-night rides</div>
+      <div class="neon-sub reveal">THROUGH THE STREETS OF MYSORE &amp; PUNE</div>
+      <p class="lede reveal" style="margin-top:28px">Empty roads, streetlights flickering past, the music a little too loud and snacks we definitely didn't need. Some of my favourite memories are just us, driving nowhere in particular, long after the city went to sleep.</p>
+    </div>
+    <div class="rides-grid">
+      <div class="ride-col"><h3><span>Mysore</span> nights</h3><div class="ride-cards" id="ridesMysore"></div></div>
+      <div class="ride-col"><h3><span>Pune</span> nights</h3><div class="ride-cards" id="ridesPune"></div></div>
+    </div>
+    <p class="rides-coda reveal">Bangalore, you're next. Same seat, same playlist, same girl. ✦</p>
+  </div>
+</section>
+
+<!-- ============ BANNER ============ -->
+<section class="banner" id="banner1">
+  <img src="data:," data-p="ARPG3682" alt="The two of us with arms outstretched on a beach" data-photo="ARPG3682">
+  <div class="banner-text"><div class="eyebrow" style="margin-bottom:18px">✦</div><div class="q" id="quote1">Arms wide open — to the sea, to the sky, and to every tomorrow with you.</div></div>
+</section>
+
+<!-- ============ GRACE ============ -->
+<section id="grace">
+  <div class="h-pin">
+    <div class="h-track" id="hTrack">
+      <div class="h-intro">
+        <div class="eyebrow">The style file</div>
+        <h2 class="h2">Six yards of <span class="script gold-text">grace</span></h2>
+        <p class="lede">Ikat, silk, sequins, fairy lights. Whatever you wear, you make it look like it was woven just for you.</p>
+        <p class="eyebrow" style="margin-top:30px;color:var(--muted)">Keep scrolling →</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BIRTHDAYS ============ -->
+<section id="bdays">
+  <div class="wrap center">
+    <div class="eyebrow reveal">Every 3rd of December</div>
+    <h2 class="h2 reveal">Birthdays, <span class="script gold-text">together</span></h2>
+    <p class="lede reveal">Three birthdays as husband and wife, in three different cities.</p>
+    <div class="bday-grid" id="bdayGrid"></div>
+  </div>
+</section>
+
+<!-- ============ CAROUSEL ============ -->
+<section id="gallery">
+  <div class="wrap center">
+    <div class="eyebrow reveal">The gallery</div>
+    <h2 class="h2 reveal">Every frame, <span class="script gold-text">you</span></h2>
+    <p class="lede reveal">Drag to spin. Tap any photo to see it up close.</p>
+  </div>
+  <div class="stage" id="stage"></div>
+  <div class="stage-hint">⟵ drag ⟶</div>
+</section>
+
+<!-- ============ CAKE ============ -->
+<section id="cake">
+  <div class="spot"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">The best part</div>
+    <h2 class="h2 reveal">Make a <span class="script gold-text">wish</span></h2>
+    <p class="lede reveal" style="margin:0 auto">Close your eyes, make your wish, then blow into your mic — or just tap the candles.</p>
+    <div class="cake-wrap" id="cakeWrap">
+      <div class="plate"></div>
+      <div class="tier t1"><div class="band2"></div><svg viewBox="0 0 300 40" preserveAspectRatio="none" data-drip="#fff1c1"></svg></div>
+      <div class="tier t2"><div class="dots"></div><svg viewBox="0 0 230 40" preserveAspectRatio="none" data-drip="#fffaf0"></svg></div>
+      <div class="tier t3"><svg viewBox="0 0 160 40" preserveAspectRatio="none" data-drip="#f2a7bf"></svg></div>
+      <div class="candles" id="candles">
+        <div class="candle">2<span class="wick"></span><span class="flame"></span></div>
+        <div class="candle">8<span class="wick"></span><span class="flame"></span></div>
+      </div>
+    </div>
+    <div class="cake-actions">
+      <button class="btn" id="micBtn">🎤 Blow with mic</button>
+      <button class="btn ghost" id="blowBtn">Tap to blow</button>
+    </div>
+    <div class="mic-meter" id="micMeter"><i></i></div>
+    <div class="wish-msg gold-text" id="wishMsg">May every wish come true</div>
+  </div>
+</section>
+
+<!-- ============ FINALE ============ -->
+<section id="finale">
+  <div>
+    <div class="eyebrow reveal">Today, tomorrow, always</div>
+    <div class="h2 reveal" style="margin-bottom:0">Happy Birthday</div>
+    <div class="finale-name gold-text reveal" data-name>Lucy</div>
+    <svg class="heart" viewBox="0 0 32 29"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2a7bf"/><stop offset="1" stop-color="#a3173a"/></linearGradient></defs><path fill="url(#hg)" d="M16 28.6 13.7 26.5C5.6 19.2.3 14.4.3 8.5.3 3.7 4.1 0 8.9 0c2.7 0 5.3 1.3 7.1 3.3C17.8 1.3 20.4 0 23.1 0c4.8 0 8.6 3.7 8.6 8.5 0 5.9-5.3 10.7-13.4 18L16 28.6z"/></svg>
+    <p class="lede reveal" style="margin:0 auto">Here's to 28, to Bangalore, and to every chapter still waiting for us.</p>
+    <div class="job-card reveal"><b>✦ ALSO TODAY ✦</b><span>Day one at the new job. Go get 'em, superstar.</span></div>
+    <div class="sign reveal">— with all my love, <span data-from>Asutosh</span></div>
+    <div style="margin-top:40px" class="reveal"><button class="btn" id="again">🎆 Celebrate again</button></div>
+  </div>
+</section>
+</main>
+<footer>Made with love · Mysore → Pune → Bangalore · 3 December</footer>
+
+<button id="music" aria-label="Toggle music"><span class="bars"><i></i><i></i><i></i><i></i></span></button>
+
+<div id="lb" role="dialog" aria-modal="true">
+  <button class="lb-close" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" aria-label="Previous">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-next" aria-label="Next">›</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>
+/* =====================================================================
+   ✏️  EDIT ME — everything personal lives here
+   Photos are referenced by file name (without extension) from final-photos/;
+   the site loads the encrypted copies in photos/.
+   ===================================================================== */
+const CONFIG = {
+  name: "Lucy",
+  from: "Asutosh",
+  birth: [1998, 12, 3],       // year, month, day
+  wedding: [2024, 11, 24],
+
+  // Optional: to show a Bangalore photo instead of the "More memories to cherish"
+  // card, add it to final-photos/, re-run tools/encrypt_photos.py, and put its
+  // file name (without extension) here, e.g. "bangalore".
+  bangalore: null,
+
+  // Captions for the lightbox. Any photo not listed here borrows its chapter's title.
+  captions: {
+    "ARPG9657": ["The day you chose me", "24 Nov 2024"],
+    "ARPG3480": ["Laughing on the steps", "Before the wedding"],
+    "ARPG3533": ["Forehead to forehead", "Before the wedding"],
+    "ARPG3682": ["Arms wide open", "Before the wedding"],
+    "20250311_215053": ["Our red car, an empty Mysore street", "Mysore nights"],
+    "20250105_021931": ["2 a.m. feasts", "Mysore nights"],
+    "20241227_202016": ["Dinner dates that ran late", "Mysore nights"],
+    "20250309_222142": ["One more stop before home", "Mysore nights"],
+    "20250620_224304": ["Dressed up for a Pune night out", "Pune nights"],
+    "20261124_204137": ["Scooter rides", "Pune nights"],
+    "20261124_211421": ["Dessert after dark", "Pune nights"],
+    "20260531_015254": ["Pune to Nariman Point at 2 a.m. Your idea!", "Pune nights"],
+    "20261114_213129": ["The wink", "Nov 2026"],
+    "20261118_104409": ["Golden hour, golden girl", "Nov 2026"],
+  },
+
+  // The story. {city} entries are big dividers; {feature:"wedding"} marks where the wedding section sits.
+  chapters: [
+    { city: "Bhubaneswar", sub: "Where it all began", range: "2024" },
+    { d: "2024", t: "A profile that changed everything",
+      p: "It started on a marriage website. I talked to your parents for hours, and every call made me more curious about the daughter they spoke about with so much pride. That daughter was you.",
+      card: { icon: "💌", big: "A match", small: "on a marriage website" } },
+    { d: "Hotel Shiroz, Bhubaneswar", t: "The first time I saw you",
+      p: "Our families met at Hotel Shiroz, and in the middle of all the introductions, there you were. I don't remember much of what anyone said that day. I only remember you.",
+      card: { icon: "🏨", big: "Hotel Shiroz", small: "Bhubaneswar · our families meet" } },
+    { city: "Mysore", sub: "Getting to know you", range: "2024" },
+    { d: "23 June 2024", t: "Mysore, just the two of us",
+      p: "I came all the way to Mysore just to get to know you. You met me with that easy laugh and a red striped top, the wind off the lake kept messing up your hair, and by the end of the day I didn't want to let go of your hand.",
+      f: "20240623_125219", inset: "20240623_124924", more: ["20240623_120018", "20240623_115622"] },
+    { d: "17 August 2024", t: "Our first date",
+      p: "You wore that black-and-white dress, laughed at all my jokes, and talked about everything under the sun. I think I knew that night.",
+      f: "20240817_231939", inset: "20240817_224427", more: ["PXL_20240824_122640949"] },
+    { feature: "wedding" },
+    { city: "Mysore", sub: "Our first home", range: "24 Nov 2024 – 15 May 2025" },
+    { d: "3 December 2024", t: "Your first birthday as my wife",
+      p: "You hugged a panda almost as big as you, cut a cake with our faces on it, and wore the happiest smile in the room.",
+      f: "20241203_125909", inset: "20241203_134555", more: ["20241203_151214", "20241203_200322"] },
+    { d: "December 2024 – May 2025", t: "Life in Mysore",
+      p: "You turned a rented flat into our first home: breakfast on the floor, Christmas lights, 2 a.m. feasts, cosy cafés and lazy afternoons.",
+      f: "20241227_221512", inset: "20250109_210541",
+      more: ["20241208_111617", "20241227_202016", "20250101_123425", "20250105_021931", "20250309_222142", "20250311_215053", "20250328_091406"] },
+    { d: "14 February 2025", t: "Our first Valentine's",
+      p: "Our first Valentine's Day as husband and wife: a floor full of red heart balloons, candlelight and roses, and you right in the middle of it all.",
+      f: "20250215_043647" },
+    { d: "17 February 2025", t: "Our first car", milestone: true,
+      p: "Our first milestone as a couple. You stood beside that shiny red car with a marigold garland on its bonnet, beaming. That little red car went on to carry us to Coorg, to Goa, to Nariman Point at 2 a.m. and on so many late-night rides.",
+      f: "20250217_185353", inset: "20250217_171803",
+      more: ["20250217_171251", "20250322_175406", "20250322_175536", "20250322_175745", "20250322_180206", "20250322_180336"] },
+    { d: "16 March 2025", t: "Back where it all started",
+      p: "Nine months after I first came to meet you, we drove our own car back to the same lakeside in Mysore. You stood in the same spot, the sun on the water behind you, and I held your hand exactly like I did the first time.",
+      f: "20250316_171838", inset: "20250316_181955",
+      more: ["20250316_172302", "20250316_172734", "20250316_175831", "20250316_181513", "20250316_181807"] },
+    { d: "26 May 2025", t: "Your first Savitri",
+      p: "Your first Savitri Brata as a wife. Mehendi past midnight, a blue saree in the morning, and a whole day spent praying for us. I have never felt more cherished.",
+      f: "20250526_121722", inset: "20250526_134224", more: ["20250526_003940", "20250526_005243"] },
+    { city: "Pune", sub: "New city, new us", range: "1 Jun 2025 – 27 Nov 2026" },
+    { d: "June 2025", t: "Settling into Pune",
+      p: "You made a brand-new city feel like ours in a matter of weeks: unpacking boxes, dressing up for nights out, and cooking experiments long past midnight.",
+      f: "20250620_224304", inset: "20250628_154450", more: ["20250622_082249", "20250705_234557", "20250707_235102", "20260204_231844"] },
+    { d: "August 2025", t: "And then you brought Clover home",
+      p: "You brought Clover into our lives. You're the one Clover runs to and curls up beside, and the reason our home is louder and happier than ever.",
+      f: "20250827_225620", inset: "20250822_183558", more: ["20250825_211101", "20250901_110905", "20250915_033452", "20251004_105123", "20251031_194308", "20251107_205212", "20251223_182738"] },
+    { d: "20 October 2025", t: "Our first Diwali",
+      p: "You covered the floor in marigolds, spent hours on that rangoli, lit every diya, and made our first Diwali feel like home.",
+      f: "20251020_202824", inset: "20251020_202252", more: ["20251020_160544", "20251020_172856", "20251020_203204"] },
+    { d: "24 November 2025", t: "Our first anniversary", milestone: true,
+      p: "One year since you chose me. A rooftop dinner under the palms, you in white with your hair down, and a cake at the stroke of midnight.",
+      f: "20251123_225336", inset: "20251124_000119", more: ["20251123_224348", "20251123_225437", "20251123_225446", "20251123_235245"] },
+    { d: "3 December 2025", t: "Birthday number two",
+      p: "Balloons, fairy lights, cake at midnight, a black saree that stole the show, and you glowing through all of it, with Clover sneaking into every photo.",
+      f: "20251203_004555", inset: "20251203_174848", more: ["20251203_003331", "20251203_003405", "20251203_003912", "20251203_004535", "20251203_174721"] },
+    { d: "16 May 2026", t: "Your second Savitri",
+      p: "A Sambalpuri saree, a hall full of prayers, and that funny face you pulled just for my camera. Another year of you praying for us, and another year of me feeling like the luckiest man alive.",
+      f: "20260516_114617", inset: "20260516_143009", more: ["20260516_114504", "20260516_120536", "20260516_123512", "20260516_143021"] },
+    { d: "30–31 May 2026", t: "Midnight drive to Nariman Point",
+      p: "It was all your idea. Late one night you said, \"Let's go to Mumbai,\" and I said yes. We jumped in the car, drove through the dark, and at 2 a.m. you stood at Nariman Point with your arms wide open to the city lights. An adventure I will never forget.",
+      f: "20260531_015354", inset: "20260531_015737", more: ["20260531_015254"] },
+    { d: "August – September 2026", t: "A home of our own", milestone: true,
+      p: "Our second biggest milestone, and it was entirely your idea. You dreamed it, I just did the running around. You held that giant golden key, signed on the dotted line, and made \"our own home\" real.",
+      f: "20260830_194918", inset: "20260830_193442", more: ["20260923_100245", "20260923_105303"] },
+    { d: "8 November 2026", t: "Our second Diwali",
+      p: "Another rangoli by your hands, then sparklers and fountains lighting up the night, and you grinning like a kid at every single one.",
+      f: "20261108_181850", inset: "20261108_210226", more: ["20261108_203954", "20261108_212913"] },
+    { d: "2025 – 2026", t: "All the little moments",
+      p: "Between the big days: a new saree for every occasion, scooter rides, silly faces, fairy lights and far too many desserts. You made the ordinary days my favourite ones.",
+      f: "20261118_194653", inset: "20261114_213129",
+      more: ["20260512_225040", "20260524_151704", "20260820_092751", "20260914_115803", "20261118_104311", "20261118_104350", "20261118_104409", "20261120_093846", "20261124_204137", "20261124_211421"] },
+    { d: "27 November 2026", t: "Goodbye, Pune",
+      p: "You said goodbye to the city that gave us Clover, two Diwalis and a home of our own, and still smiled for one last selfie. A lot of boxes, mixed feelings, and so much excitement for what's next.",
+      f: "20261127_182115", inset: "20261127_181425" },
+    { city: "Bangalore", sub: "The newest chapter", range: "28 Nov 2026 →" },
+    { d: "28 November 2026", t: "Hello, Bangalore",
+      p: "A new city, a half-unpacked home, and on your birthday, your very first day at your new job. You're starting a whole new chapter, and I couldn't be prouder of you.",
+      bangalore: true },
+  ],
+
+  // Every getaway, in order. xy = position on the journey map; c = stamp colour.
+  trips: [
+    { t: "Coorg", d: "14 Mar 2025", xy: [181, 554], c: "#2f7d4a",
+      p: "Our first long drive in our own car, and you took the wheel like you'd been doing it forever.",
+      f: "20250314_155216", photos: ["20250314_155216", "20250314_174001", "20250314_174105", "20250314_174636", "20250314_183641"] },
+    { t: "Andaman & Nicobar", d: "29 Mar – 3 Apr 2025", xy: [640, 572], c: "#1f6fa8", lab: [0, 34, "middle"],
+      p: "Our first big trip. You chased sunrises on empty beaches, braved the ferry, and swung in a hammock like you never wanted to leave.",
+      f: "20250331_051322", photos: ["20250329_084350", "20250329_101110", "20250329_173430", "20250329_204234", "20250330_151401", "20250331_051322", "20250331_051653", "20250331_153505", "20250331_202513", "20250401_151114", "20250403_102330", "20250403_102349"] },
+    { t: "Coorg, round two", d: "26–27 Apr 2025", xy: [176, 540], c: "#8a1536",
+      p: "A one-day trip with your parents that turned into two days, with no luggage at all. You laughed through every minute of it.",
+      f: "20250426_182517", photos: ["20250426_142911", "20250426_153349", "20250426_153546", "20250426_182517", "20250426_223708", "20250427_100134", "20250427_101028", "20250427_104249"] },
+    { t: "Wayanad", d: "3–4 May 2025", xy: [192, 572], c: "#c98a10",
+      p: "You disappeared into a field of sunflowers, and somehow outshone every single one of them.",
+      f: "20250503_112153", photos: ["20250503_112153", "20250503_112415", "20250503_112421", "20250503_113535", "20250503_144317", "20250503_145351", "20250503_152532", "20250503_205836", "20250504_094324", "20250504_123340"] },
+    { t: "BR Hills", d: "11 May 2025", xy: [220, 565], c: "#4a6b2a",
+      p: "One last hilltop before we left Mysore. You stood at the edge, looking out over the forest like it all belonged to you.",
+      f: "20250511_151523", photos: ["20250511_151523", "20250511_152058", "20250511_160905"] },
+    { t: "Gopalpur", d: "27–28 May 2025", xy: [429, 384], c: "#c2185b", lab: [-14, 26, "end"],
+      p: "Waves at your feet, a glowing heart-shaped frame on the beach, and you in a blue saree that evening. Pure magic.",
+      f: "20250527_181152", photos: ["20250527_170544", "20250527_172525", "20250527_181152", "20250527_181718", "20250527_223010", "20250527_224653", "20250528_120443"] },
+    { t: "Mahabaleshwar", d: "15–17 Aug 2025", xy: [126, 420], c: "#5a2a86",
+      p: "Monsoon mist, a black umbrella, and you in that black-and-white gown under the fairy lights. You owned every single frame.",
+      f: "20250816_213414", photos: ["20250815_104933", "20250815_105306", "20250816_182455", "20250816_184043", "20250816_194821", "20250816_213414", "20250817_131242"] },
+    { t: "Puri", d: "14 Nov 2025", xy: [462, 373], c: "#d35400", lab: [16, 18, "start"],
+      p: "An evening by the sea at Puri, the waves rolling in behind you and a swing all to yourself.",
+      f: "20251114_180352", photos: ["20251114_171947", "20251114_180352", "20251114_182355"] },
+    { t: "Mulshi", d: "16–17 Jan 2026", xy: [122, 408], c: "#b03a2e",
+      p: "Lakeside sunsets, a bonfire with friends, and you watching the hills turn pink.",
+      f: "20260116_181010", photos: ["20260116_174553", "20260116_180421", "20260116_181010", "20260116_224848", "20260117_125833", "20260117_133546"] },
+    { t: "Manali", d: "23–27 Jan 2026", xy: [220, 64], c: "#2c6e8f", lab: [16, -2, "start"],
+      p: "You stood in front of snow-capped mountains, played in the snow, blew flying kisses at the camera, and looked like you belonged up there.",
+      f: "20260124_160056", photos: ["20260123_041939", "20260124_093737", "20260124_122046", "20260124_122418", "20260124_154506", "20260124_160056", "20260124_160220", "20260124_160858", "20260124_164734", "20260124_164954", "20260125_001539", "20260125_161608", "20260125_161724", "20260126_130554", "20260126_132532", "20260126_134738", "20260126_140100", "20260126_214504", "20260127_112354", "20260127_131005", "20260127_131627"] },
+    { t: "Goa", d: "19–20 Mar 2026", xy: [135, 482], c: "#e67e22", lab: [-14, 4, "end"],
+      p: "We drove our little red car all the way to Goa, and you ended it barefoot in the waves at sunset, holding my hand.",
+      f: "20260320_183051", photos: ["20260319_112916", "20260319_135326", "20260319_162433", "20260319_164913", "20260319_214136", "20260320_111202", "20260320_171444", "20260320_171814", "20260320_173148", "20260320_183051"] },
+    { t: "Lonavala", d: "11–12 Apr 2026", xy: [118, 396], c: "#6d4c41",
+      p: "Coffee under the trees, a cosy loft cabin, and you in fluffy bunny-ear earmuffs in a sweet shop.",
+      f: "20260411_100916", photos: ["20260411_100916", "20260411_130320", "20260411_191910", "20260411_214948", "20260411_223441", "20260412_132216", "20260412_175506"] },
+    { t: "Kodaikanal", d: "1–3 May 2026", xy: [229, 608], c: "#2e7d32", lab: [14, 4, "start"],
+      p: "Misty forests and giant eucalyptus trees, and you posing against every single one of them.",
+      f: "20260503_111524", photos: ["20260501_175258", "20260502_153545", "20260502_155710", "20260502_160240", "20260502_161417", "20260503_111524", "20260503_114333", "20260503_173711", "20260503_193708"] },
+    { t: "Rameswaram & Dhanushkodi", d: "4–5 May 2026", xy: [281, 634], c: "#00838f", lab: [14, 4, "start"],
+      p: "A temple visit in a white-and-red saree, then the long road to Dhanushkodi, where the land ends and you waved at the sea.",
+      f: "20260505_101745", photos: ["20260504_183341", "20260505_084025", "20260505_084056", "20260505_092047", "20260505_101745", "20260505_101747"] },
+    { t: "Mahabaleshwar, with your parents", d: "18–19 Jul 2026", xy: [132, 430], c: "#7b1fa2",
+      p: "Back to Mahabaleshwar, this time with your parents, and you in a blue off-shoulder dress at a window seat in the rain.",
+      f: "20260719_164820", photos: ["20260718_130740", "20260718_152643", "20260719_132441", "20260719_132546", "20260719_164642", "20260719_164820", "20260719_165329"] },
+    { t: "Mysore, revisited", d: "16–19 Aug 2026", xy: [212, 566], c: "#ad1457",
+      p: "Back to the city where it all began, winking at the camera and eating our way through every old favourite.",
+      f: "20260816_165004", photos: ["20260816_164922", "20260816_165004", "20260816_180716", "20260816_221202", "20260819_101821"] },
+  ],
+
+  wedding_text:
+    `Ours was an arranged marriage. It began with a profile on a marriage website and long phone calls with your parents. I first saw you at Hotel Shiroz in Bhubaneswar, the day our families met, and then I travelled to Mysore just to get to know you.<br><br>On <em>24 November 2024</em>, <em>you chose me</em>. You chose to trust me with your heart, your dreams and your whole life. Every single day I feel like the luckiest man alive, and I am so thankful it's you.`,
+  wedding_thanks: "Thank you for choosing me. I'd choose you in every lifetime. ♡",
+
+  rides: {
+    mysore: ["20250311_215053", "20250105_021931", "20241227_202016", "20250309_222142"],
+    pune:   ["20250620_224304", "20261124_204137", "20261124_211421", "20260531_015254"],
+  },
+
+  birthdays: [
+    { f: "20241203_125909", y: "2024", city: "Mysore", n: "1st" },
+    { f: "20251203_004555", y: "2025", city: "Pune", n: "2nd" },
+    { bangalore: true, y: "2026", city: "Bangalore", n: "3rd" },
+  ],
+
+  grace: [
+    { f: "20260516_114617", c: "Sambalpuri ikat" },
+    { f: "20251020_202252", c: "Diwali red" },
+    { f: "20260820_092751", c: "Ikat in the garden" },
+    { f: "20261118_104311", c: "Silk, gold and grace" },
+    { f: "20251203_004555", c: "Birthday black" },
+    { f: "20261118_194653", c: "Fairy lights & silk" },
+    { f: "20241227_221512", c: "Christmas sparkle" },
+    { f: "20260914_115803", c: "Pretty in pink" },
+    { f: "20261120_093846", c: "Morning light" },
+  ],
+
+  carousel: [
+    "20240623_125219", "20240817_231939", "ARPG9657", "ARPG3533", "20241203_125909", "20250217_185353", "20250311_215053",
+    "20250316_171838", "20250331_051322", "20250426_182517", "20250503_112153", "20250527_181152", "20250620_224304", "20250816_213414",
+    "20250827_225620", "20251020_202824", "20251123_225336", "20251203_004555", "20260124_160858", "20260125_161724", "20260320_183051",
+    "20261118_104409", "20260503_111524", "20261114_213129", "20260719_164820", "20260830_193442", "20261108_210226", "ARPG3480",
+  ],
+
+
+};
+</script>
+
+<script>
+(() => {
+"use strict";
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const rand = (a, b) => a + Math.random() * (b - a);
+const HAS_GSAP = !!window.gsap;
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const TOUCH = matchMedia("(pointer: coarse)").matches;
+const C = CONFIG;
+/* ---------- encrypted photos ----------
+   Photos live encrypted in photos/ (see tools/encrypt_photos.py) and are decrypted
+   here in the browser, only when they're about to scroll into view. */
+const PHOTO_KEY = "cTkG4NXyWL1mlVQlVGxjYJ1smSvtzL1KNjDfSy4V6p4=";
+const Photos = (() => {
+  const waiting = {}, cache = new Map();
+  const bytes = b64 => Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  const keyP = crypto.subtle.importKey("raw", bytes(PHOTO_KEY), "AES-GCM", false, ["decrypt"]);
+  window.__P = (id, b64) => { const done = waiting[id]; if (done) { delete waiting[id]; done(b64); } };
+  const fetchJs = id => new Promise((ok, fail) => {
+    waiting[id] = ok;
+    const sc = document.createElement("script");
+    sc.src = `photos/${id}.js`;
+    sc.onload = () => sc.remove();
+    sc.onerror = () => { delete waiting[id]; sc.remove(); fail(new Error("missing photo " + id)); };
+    document.head.appendChild(sc);
+  });
+  function url(f, small) {
+    const id = small ? f + ".t" : f;
+    if (!cache.has(id)) cache.set(id, fetchJs(id).then(async b64 => {
+      const data = bytes(b64);
+      const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: data.subarray(0, 12) }, await keyP, data.subarray(12));
+      return URL.createObjectURL(new Blob([plain], { type: "image/webp" }));
+    }));
+    return cache.get(id);
+  }
+  function fill(el) { url(el.dataset.p, el.hasAttribute("data-t")).then(u => { el.src = u; el.dataset.ok = ""; }, () => {}); }
+  // decrypt each photo shortly before it scrolls into view
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); fill(e.target); } }), { rootMargin: "1200px" });
+  const watch = (root = document) => $$("img[data-p]:not([data-ok])", root).forEach(el => io.observe(el));
+  return { url, watch, fill };
+})();
+const pic = (f, small) => `src="data:," data-p="${f}"${small ? " data-t" : ""}`;
+const pad = n => String(n).padStart(2, "0");
+if (HAS_GSAP && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+
+const hearts = () => Array.from({ length: 9 }, (_, i) => `<i style="left:${6 + i * 11}%;animation-duration:${5 + (i % 3) * 1.5}s;animation-delay:-${(i * .9).toFixed(1)}s">♥</i>`).join("");
+const placeholder = (sub = "Bangalore · 2026 →") =>
+  C.bangalore ? `<img ${pic(C.bangalore)} alt="Bangalore">`
+  : `<div class="ph"><div class="ph-in"><span class="ph-ico">🏡</span><b class="gold-text">More memories to cherish</b><small>${sub}</small></div>${hearts()}</div>`;
+
+/* ---------- photo catalogue (for the lightbox) ---------- */
+const CAPS = {};
+Object.entries(C.captions).forEach(([f, [c, d]]) => (CAPS[f] = { c, d }));
+const SETS = {};
+C.chapters.forEach((ch, k) => { const list = [ch.f, ch.inset, ...(ch.more || [])].filter(Boolean); SETS["ch" + k] = list; list.forEach(f => { if (!CAPS[f]) CAPS[f] = { c: ch.t, d: ch.d }; }); });
+C.trips.forEach((tr, k) => { SETS["tr" + k] = tr.photos; tr.photos.forEach(f => { if (!CAPS[f]) CAPS[f] = { c: tr.t, d: tr.d }; }); });
+SETS.mysore = C.rides.mysore; SETS.pune = C.rides.pune;
+[...C.grace.map(g => g.f), ...C.carousel, ...C.rides.mysore, ...C.rides.pune, ...C.birthdays.map(b => b.f).filter(Boolean)]
+  .forEach(f => { if (!CAPS[f]) CAPS[f] = { c: "", d: "" }; });
+const dateKey = f => (f.match(/(\d{8})/) || [, f.startsWith("ARPG") ? "20241124" : "99999999"])[1] + f;
+const ALL = Object.keys(CAPS).sort((a, b) => dateKey(a).localeCompare(dateKey(b)));
+const photoIndex = Object.fromEntries(ALL.map((f, i) => [f, i]));
+
+/* ---------- personalise ---------- */
+$$("[data-name]").forEach(e => (e.textContent = C.name));
+$$("[data-initial]").forEach(e => (e.textContent = C.name[0]));
+$$("[data-from]").forEach(e => (e.textContent = C.from));
+document.title = `Happy Birthday, ${C.name}`;
+
+const [BY, BM, BD] = C.birth;
+const thisYear = new Date().getFullYear();
+const turning = thisYear - BY;
+$("#heroDates").innerHTML = `${pad(BD)} · ${pad(BM)} · ${BY} &nbsp;✦&nbsp; ${pad(BD)} · ${pad(BM)} · ${thisYear}`;
+$("#ageNum").textContent = turning; $("#trips").textContent = turning; $("#sunAge").textContent = turning;
+$("#ringText").textContent = `HAPPY BIRTHDAY ✦ ${C.name.toUpperCase()} ✦ ${BD} DECEMBER ✦ `.repeat(2);
+$("#bandA").textContent = `HAPPY BIRTHDAY ${C.name.toUpperCase()} ✦ ${pad(BD)}.${pad(BM)} ✦ ${turning} ✦ `.repeat(8);
+$("#bandB").textContent = `MYSORE ✦ PUNE ✦ BANGALORE ✦ I LOVE YOU ✦ `.repeat(8);
+$("#wedText").innerHTML = C.wedding_text;
+$("#wedThanks").textContent = C.wedding_thanks;
+
+function updateStatus() {
+  const n = new Date();
+  const start = new Date(n.getFullYear(), BM - 1, BD), end = new Date(n.getFullYear(), BM - 1, BD + 1);
+  const el = $("#statusText"), lab = $("#ageLabel");
+  if (n < start) {
+    const s = Math.floor((start - n) / 1000);
+    const d = Math.floor(s / 86400), h = Math.floor(s / 3600) % 24, m = Math.floor(s / 60) % 60, ss = s % 60;
+    el.innerHTML = `Your birthday begins in <b>${d ? d + "d " : ""}${pad(h)}h ${pad(m)}m ${pad(ss)}s</b>`;
+    lab.innerHTML = "years young,<br>starting at midnight ✦";
+  } else if (n < end) {
+    el.innerHTML = `<b>It's your birthday</b> 🎉 &amp; day one at the new job`;
+    lab.innerHTML = "years of being<br>wonderfully you";
+  } else {
+    el.innerHTML = `Still celebrating you ✦`;
+    lab.innerHTML = "years of being<br>wonderfully you";
+  }
+}
+updateStatus(); setInterval(updateStatus, 1000);
+
+/* ================= MUSIC (synthesised music-box waltz) ================= */
+const Music = (() => {
+  let ac, master, wet, on = false, startAt = 0, cursor = 0, loopN = 0;
+  const f = n => { const m = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }; const o = +n.slice(-1); return 440 * 2 ** ((m[n[0]] + (n[1] === "b" ? -1 : 0) + (o + 1) * 12 - 69) / 12); };
+  const BEAT = 0.6, LOOP = 28;
+  const mel = [["G4",.75],["G4",.25],["A4",1],["G4",1],["C5",1],["B4",2],["G4",.75],["G4",.25],["A4",1],["G4",1],["D5",1],["C5",2],["G4",.75],["G4",.25],["G5",1],["E5",1],["C5",1],["B4",1],["A4",1],["F5",.75],["F5",.25],["E5",1],["C5",1],["D5",1],["C5",3]];
+  const chords = [["C3",["E3","G3"]],["G2",["F3","B3"]],["G2",["F3","B3"]],["C3",["E3","G3"]],["C3",["E3","Bb3"]],["F2",["A3","C4"]],["C3",["E3","G3"]],["C3",["E3","G3"]]];
+  const events = [];
+  let t = 0; for (const [n, d] of mel) { events.push({ t, n, v: .22, kind: "bell", dur: 2.2 }); t += d; }
+  chords.forEach(([b, ch], i) => { const s = 1 + i * 3; events.push({ t: s, n: b, v: .14, kind: "bass", dur: 1.4 }); ch.forEach(c => { events.push({ t: s + 1, n: c, v: .05, kind: "pad", dur: .6 }); events.push({ t: s + 2, n: c, v: .05, kind: "pad", dur: .6 }); }); });
+  events.sort((a, b) => a.t - b.t);
+  function voice(time, freq, vel, dur, kind) {
+    const g = ac.createGain(); g.connect(master); g.connect(wet);
+    g.gain.setValueAtTime(0, time);
+    g.gain.linearRampToValueAtTime(vel, time + (kind === "pad" ? .03 : .004));
+    g.gain.exponentialRampToValueAtTime(.0001, time + dur);
+    const parts = kind === "bell" ? [[1, "sine", 1], [2, "sine", .35], [3.01, "sine", .12], [4.2, "sine", .06]] : kind === "bass" ? [[1, "triangle", 1], [2, "sine", .2]] : [[1, "triangle", 1]];
+    for (const [mult, type, amp] of parts) {
+      const o = ac.createOscillator(), og = ac.createGain();
+      o.type = type; o.frequency.value = freq * mult; og.gain.value = amp;
+      o.connect(og).connect(g); o.start(time); o.stop(time + dur + .05);
+    }
+  }
+  function tick() {
+    const ahead = ac.currentTime + .3;
+    while (true) {
+      const e = events[cursor], when = startAt + (loopN * LOOP + e.t) * BEAT;
+      if (when > ahead) break;
+      const oct = loopN % 2 === 1 && e.kind === "bell" ? 2 : 1;
+      voice(when, f(e.n) * oct, e.v * (oct > 1 ? .7 : 1), e.dur, e.kind);
+      if (++cursor >= events.length) { cursor = 0; loopN++; }
+    }
+  }
+  function start() {
+    if (ac) return;
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    ac = new AC();
+    master = ac.createGain(); master.gain.value = .55; master.connect(ac.destination);
+    const conv = ac.createConvolver(), len = ac.sampleRate * 2.6, buf = ac.createBuffer(2, len, ac.sampleRate);
+    for (let ch = 0; ch < 2; ch++) { const d = buf.getChannelData(ch); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len) ** 2.6; }
+    conv.buffer = buf; wet = ac.createGain(); wet.gain.value = .4; wet.connect(conv).connect(ac.destination);
+    startAt = ac.currentTime + .25; on = true;
+    setInterval(tick, 60); tick();
+  }
+  function fanfare() {
+    if (!ac || !on) return;
+    const t0 = ac.currentTime + .05;
+    ["C5", "E5", "G5", "C6", "E6", "G6", "C7"].forEach((n, i) => voice(t0 + i * .07, f(n), .16, 2.5, "bell"));
+  }
+  function toggle() {
+    if (!ac) { start(); return true; }
+    if (on) { ac.suspend(); on = false; } else { ac.resume(); on = true; }
+    return on;
+  }
+  function pause(p) { if (ac) p ? ac.suspend() : ac.resume(); }
+  return { start, toggle, fanfare, pause, get on() { return on; } };
+})();
+
+/* ================= SKY ================= */
+(() => {
+  const cv = $("#sky"), cx = cv.getContext("2d");
+  let W, H, dpr, stars = [], petals = [], shooters = [];
+  function resize() {
+    dpr = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight;
+    cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    stars = Array.from({ length: Math.round((W * H) / 4200) }, () => ({ x: Math.random() * W, y: Math.random() * H, r: rand(.3, 1.5), p: rand(0, 6.28), s: rand(.5, 2), z: rand(.02, .12) }));
+    petals = Array.from({ length: REDUCED ? 0 : W < 700 ? 10 : 20 }, () => newPetal(true));
+  }
+  function newPetal(any) { return { x: rand(0, W), y: any ? rand(-H, H) : rand(-80, -20), s: rand(7, 15), rot: rand(0, 6.28), vr: rand(-.02, .02), vy: rand(.35, .9), sw: rand(0, 6.28), hue: Math.random() < .65 ? rand(335, 355) : rand(38, 46) }; }
+  let last = 0;
+  function frame(t) {
+    const dt = Math.min(50, t - last) / 16.67; last = t;
+    cx.clearRect(0, 0, W, H);
+    const sy = scrollY;
+    for (const s of stars) {
+      cx.globalAlpha = .25 + .75 * Math.abs(Math.sin(s.p + t * .001 * s.s));
+      cx.fillStyle = s.r > 1.2 ? "#fff1c1" : "#fff";
+      cx.beginPath(); cx.arc(s.x, ((s.y - sy * s.z) % H + H) % H, s.r, 0, 6.283); cx.fill();
+    }
+    if (!REDUCED && Math.random() < .004 * dt) shooters.push({ x: rand(W * .2, W), y: rand(0, H * .4), l: 0, v: rand(9, 14) });
+    shooters = shooters.filter(s => s.l < 1);
+    for (const s of shooters) {
+      s.l += .02 * dt; s.x -= s.v * dt; s.y += s.v * .45 * dt;
+      const g = cx.createLinearGradient(s.x, s.y, s.x + 120, s.y - 54);
+      g.addColorStop(0, `rgba(255,241,193,${1 - s.l})`); g.addColorStop(1, "rgba(255,241,193,0)");
+      cx.globalAlpha = 1; cx.strokeStyle = g; cx.lineWidth = 1.6;
+      cx.beginPath(); cx.moveTo(s.x, s.y); cx.lineTo(s.x + 120, s.y - 54); cx.stroke();
+    }
+    for (let i = 0; i < petals.length; i++) {
+      const p = petals[i];
+      p.y += p.vy * dt; p.sw += .02 * dt; p.x += Math.sin(p.sw) * .6 * dt; p.rot += p.vr * dt;
+      if (p.y > H + 30) petals[i] = newPetal(false);
+      cx.save(); cx.translate(p.x, p.y); cx.rotate(p.rot); cx.scale(1, Math.abs(Math.sin(p.sw * 1.3)) * .6 + .4);
+      cx.globalAlpha = .55;
+      const g = cx.createRadialGradient(0, -p.s * .3, 0, 0, 0, p.s);
+      g.addColorStop(0, `hsl(${p.hue},90%,88%)`); g.addColorStop(1, `hsl(${p.hue},70%,55%)`);
+      cx.fillStyle = g; cx.beginPath();
+      cx.moveTo(0, -p.s); cx.bezierCurveTo(p.s * .9, -p.s * .6, p.s * .7, p.s * .7, 0, p.s); cx.bezierCurveTo(-p.s * .7, p.s * .7, -p.s * .9, -p.s * .6, 0, -p.s);
+      cx.fill(); cx.restore();
+    }
+    cx.globalAlpha = 1;
+    requestAnimationFrame(frame);
+  }
+  addEventListener("resize", resize); resize(); requestAnimationFrame(frame);
+})();
+
+/* ================= FIREWORKS ================= */
+const FX = (() => {
+  const cv = $("#fx"), cx = cv.getContext("2d");
+  let W, H, dpr, rockets = [], parts = [], auto = 0, running = false;
+  const palettes = [[42, 95, 70], [46, 100, 82], [345, 85, 65], [330, 90, 78], [280, 70, 72], [0, 0, 100], [20, 95, 65]];
+  function resize() { dpr = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  addEventListener("resize", resize); resize();
+  function launch(x = rand(W * .15, W * .85), ty = rand(H * .12, H * .4)) {
+    rockets.push({ x, y: H + 10, vx: rand(-1, 1), vy: -Math.sqrt(2 * .09 * (H - ty)), ty, c: palettes[(Math.random() * palettes.length) | 0] });
+    wake();
+  }
+  function explode(r) {
+    const type = Math.random(), n = W < 700 ? 70 : 110, alt = palettes[(Math.random() * palettes.length) | 0];
+    for (let i = 0; i < n; i++) {
+      let vx, vy;
+      if (type < .22) { const t = (i / n) * 6.283, k = rand(.17, .2); vx = 16 * Math.sin(t) ** 3 * k; vy = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) * k; }
+      else if (type < .4) { const a = (i / n) * 6.283, sp = rand(3.6, 4); vx = Math.cos(a) * sp; vy = Math.sin(a) * sp; }
+      else { const a = rand(0, 6.283), sp = rand(.5, 1) ** .5 * rand(3, 5.6); vx = Math.cos(a) * sp; vy = Math.sin(a) * sp; }
+      parts.push({ x: r.x, y: r.y, vx, vy, life: 1, decay: rand(.008, .016), c: Math.random() < .3 ? alt : r.c, sz: rand(1.2, 2.4), tw: Math.random() < .3 });
+    }
+    for (let i = 0; i < 24; i++) { const a = rand(0, 6.283), sp = rand(.3, 1.6); parts.push({ x: r.x, y: r.y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, life: 1, decay: rand(.02, .035), c: [48, 100, 90], sz: 2.6, tw: true }); }
+  }
+  function wake() { if (!running) { running = true; requestAnimationFrame(loop); } }
+  function loop() {
+    cx.globalCompositeOperation = "destination-out"; cx.fillStyle = "rgba(0,0,0,.2)"; cx.fillRect(0, 0, W, H);
+    cx.globalCompositeOperation = "lighter";
+    if (auto && Math.random() < auto) launch();
+    for (let i = rockets.length - 1; i >= 0; i--) {
+      const r = rockets[i]; r.x += r.vx; r.y += r.vy; r.vy += .09;
+      cx.fillStyle = `hsla(${r.c[0]},${r.c[1]}%,85%,1)`; cx.beginPath(); cx.arc(r.x, r.y, 2, 0, 6.283); cx.fill();
+      for (let k = 0; k < 2; k++) parts.push({ x: r.x, y: r.y, vx: rand(-.3, .3), vy: rand(.5, 1.5), life: .6, decay: .04, c: [40, 100, 70], sz: 1.2 });
+      if (r.vy >= -.6 || r.y <= r.ty) { explode(r); rockets.splice(i, 1); }
+    }
+    for (let i = parts.length - 1; i >= 0; i--) {
+      const p = parts[i]; p.vx *= .975; p.vy = p.vy * .975 + .045; p.x += p.vx; p.y += p.vy; p.life -= p.decay;
+      if (p.life <= 0) { parts.splice(i, 1); continue; }
+      cx.fillStyle = `hsla(${p.c[0]},${p.c[1]}%,${p.c[2]}%,${p.tw ? p.life * (Math.random() < .5 ? 1 : .2) : p.life})`;
+      cx.beginPath(); cx.arc(p.x, p.y, p.sz, 0, 6.283); cx.fill();
+    }
+    if (!rockets.length && !parts.length && !auto) { cx.globalCompositeOperation = "source-over"; cx.clearRect(0, 0, W, H); running = false; return; }
+    requestAnimationFrame(loop);
+  }
+  function salvo(n = 6, spread = 1600) { for (let i = 0; i < n; i++) setTimeout(() => launch(), rand(0, spread)); }
+  return { launch, salvo, setAuto(v) { auto = REDUCED ? 0 : v; if (auto) wake(); } };
+})();
+
+/* ================= CONFETTI ================= */
+const confettiOK = typeof window.confetti === "function";
+const GOLDS = ["#f0cf7a", "#fff1c1", "#c99a3b", "#a3173a", "#f2a7bf", "#ffffff"];
+let heartShape = null;
+try { heartShape = confetti.shapeFromPath({ path: "M16 28.6 13.7 26.5C5.6 19.2.3 14.4.3 8.5.3 3.7 4.1 0 8.9 0c2.7 0 5.3 1.3 7.1 3.3C17.8 1.3 20.4 0 23.1 0c4.8 0 8.6 3.7 8.6 8.5 0 5.9-5.3 10.7-13.4 18L16 28.6z" }); } catch (e) {}
+function cannons(dur = 2500) {
+  if (!confettiOK) return;
+  const end = Date.now() + dur, k = innerWidth < 700 ? 3 : 7;
+  (function f() {
+    confetti({ particleCount: k, angle: 60, spread: 60, origin: { x: 0, y: .75 }, colors: GOLDS, zIndex: 110 });
+    confetti({ particleCount: k, angle: 120, spread: 60, origin: { x: 1, y: .75 }, colors: GOLDS, zIndex: 110 });
+    if (Date.now() < end) requestAnimationFrame(f);
+  })();
+}
+function burst(x = .5, y = .5, n = 160) {
+  if (!confettiOK) return;
+  confetti({ particleCount: n, spread: 120, startVelocity: 45, origin: { x, y }, colors: GOLDS, scalar: 1.1, zIndex: 110 });
+  if (heartShape) confetti({ particleCount: Math.round(n / 4), spread: 100, origin: { x, y }, shapes: [heartShape], colors: ["#a3173a", "#f2a7bf", "#f0cf7a"], scalar: 1.8, zIndex: 110 });
+}
+function petalShower() {
+  if (!confettiOK) return;
+  const cols = ["#ff9f1c", "#ffbf3f", "#d7263d", "#ff6b35", "#fff1c1"];
+  [.2, .5, .8].forEach((x, i) => setTimeout(() => confetti({ particleCount: innerWidth < 700 ? 40 : 80, spread: 140, startVelocity: 18, gravity: .45, ticks: 400, origin: { x, y: -.05 }, angle: 270, colors: cols, shapes: ["circle"], scalar: 1.3, zIndex: 110 }), i * 250));
+}
+
+/* ================= BALLOONS ================= */
+(() => {
+  const host = $("#balloons"); if (REDUCED) return;
+  const cols = [["#f7e3a1", "#c99a3b"], ["#ff8fb0", "#a3173a"], ["#d43a5e", "#5c0a22"], ["#fff6e5", "#c9b89a"], ["#c9a0ff", "#5a2a86"]];
+  for (let i = 0, n = innerWidth < 700 ? 7 : 13; i < n; i++) {
+    const [a, b] = cols[i % cols.length], s = rand(.55, 1.05), id = "bg" + i;
+    const el = document.createElement("div"); el.className = "balloon";
+    el.style.left = rand(-2, 96) + "%"; el.style.animationDuration = rand(14, 24) + "s"; el.style.animationDelay = -rand(0, 22) + "s"; el.style.opacity = rand(.55, .95).toFixed(2);
+    el.innerHTML = `<div class="sway" style="animation-duration:${rand(2.5, 4.5)}s"><svg width="${70 * s}" height="${190 * s}" viewBox="0 0 70 190"><defs><radialGradient id="${id}" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".25" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient></defs><ellipse cx="35" cy="40" rx="32" ry="39" fill="url(#${id})"/><path d="M31 78 L39 78 L35 84Z" fill="${b}"/><path d="M35 84 C 28 110, 44 130, 33 160 S 38 180, 35 190" stroke="rgba(255,241,193,.55)" stroke-width="1" fill="none"/></svg></div>`;
+    host.appendChild(el);
+  }
+})();
+
+/* ================= ALIVE COUNTER ================= */
+(() => {
+  const birth = new Date(BY, BM - 1, BD), wed = new Date(C.wedding[0], C.wedding[1] - 1, C.wedding[2]);
+  const els = Object.fromEntries($$("[data-k]").map(e => [e.dataset.k, e]));
+  const fmt = n => n.toLocaleString("en-IN");
+  const g = $("#ticks");
+  for (let i = 0; i < turning; i++) {
+    const a = (i / turning) * Math.PI * 2 - Math.PI / 2;
+    const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    c.setAttribute("cx", 170 + Math.cos(a) * 150); c.setAttribute("cy", 170 + Math.sin(a) * 150); c.setAttribute("r", 4.2); c.setAttribute("class", "tick");
+    g.appendChild(c);
+  }
+  function upd() {
+    const n = new Date(), s = Math.floor((n - birth) / 1000);
+    let y = n.getFullYear() - BY; if (n < new Date(n.getFullYear(), BM - 1, BD)) y--;
+    els.years.textContent = y;
+    els.days.textContent = fmt(Math.floor(s / 86400));
+    els.hours.textContent = fmt(Math.floor(s / 3600));
+    els.minutes.textContent = fmt(Math.floor(s / 60));
+    els.seconds.textContent = fmt(s);
+    $("#sunrises").textContent = fmt(Math.floor(s / 86400));
+    $("#married").textContent = fmt(Math.floor((n - wed) / 864e5));
+  }
+  upd(); setInterval(upd, 1000);
+})();
+
+/* ================= CHAPTERS ================= */
+(() => {
+  let host = $("#tlA"), side = 0, num = 0;
+  for (const [k, ch] of C.chapters.entries()) {
+    if (ch.feature === "wedding") { host = $("#tlB"); side = 0; continue; }
+    if (ch.city) {
+      const d = document.createElement("div"); d.className = "tl-city";
+      d.innerHTML = `<div class="inner"><div class="big">${ch.city.toUpperCase()}</div><div class="sub gold-text">${ch.sub}</div><div class="eyebrow range">${ch.range}</div></div>`;
+      host.appendChild(d); continue;
+    }
+    num++; side++;
+    const el = document.createElement("div"); el.className = "tl-item " + (side % 2 ? "left" : "right"); el.dataset.set = "ch" + k;
+    const main = ch.bangalore
+      ? `<div class="tl-photo ph-wrap">${placeholder()}</div>`
+      : ch.card
+      ? `<div class="tl-photo tl-card"><div><span class="ic">${ch.card.icon}</span><b class="gold-text">${ch.card.big}</b><small>${ch.card.small}</small></div></div>`
+      : `<div class="tl-photo" data-photo="${ch.f}"><img ${pic(ch.f, true)} alt="${ch.t}">${ch.milestone ? `<span class="ms">★ MILESTONE</span>` : ""}</div>`;
+    const more = ch.more || [];
+    el.innerHTML = `<span class="tl-dot"></span>
+      <div class="tl-media">${main}
+        ${ch.inset ? `<div class="tl-inset" data-photo="${ch.inset}"><img ${pic(ch.inset, true)} alt=""></div>` : ""}
+      </div>
+      <div class="tl-text">
+        <div class="tl-date">CHAPTER ${pad(num)} <span>✦</span> ${ch.d.toUpperCase()}</div>
+        <div class="tl-title">${ch.t}</div><p>${ch.p}</p>
+        ${more.length ? `<div class="tl-more">${more.length} more from this chapter →</div><div class="tl-strip">${more.map(f => `<button data-photo="${f}" aria-label="Open photo"><img ${pic(f, true)} alt=""></button>`).join("")}</div>` : ""}
+      </div>`;
+    host.appendChild(el);
+  }
+})();
+
+/* ================= WEDDING TORAN ================= */
+(() => {
+  const t = $("#toran"), n = innerWidth < 700 ? 9 : 22;
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement("i"), alt = i % 2;
+    s.style.setProperty("--h", (alt ? rand(90, 130) : rand(140, 190)) + "px");
+    s.style.setProperty("--m1", alt ? "#ffbf3f" : "#ff8c1a");
+    s.style.setProperty("--m2", alt ? "#e8890c" : "#d7263d");
+    s.style.animationDuration = rand(2.4, 3.8) + "s"; s.style.animationDelay = -rand(0, 3) + "s";
+    t.appendChild(s);
+  }
+})();
+
+/* ================= ADVENTURES ================= */
+(() => {
+  const n = C.trips.length, shots = C.trips.reduce((a, t) => a + t.photos.length, 0);
+  $("#tripCount").textContent = n;
+  $("#tripsLine").textContent = `✈ ${n} getaways and counting. Every one of them is stamped below.`;
+  $("#tripStats").innerHTML = `<span><b>${n}</b>getaways</span><span><b>${shots}</b>photos</span><span><b>1</b>little red car</span><span><b>∞</b>memories</span>`;
+  $("#tripsGrid").innerHTML = C.trips.map((tr, k) => {
+    const [mon, yr] = [tr.d.replace(/^.*?([A-Z][a-z]{2}) (\d{4})$/, "$1").toUpperCase(), tr.d.slice(-4)];
+    return `<figure class="trip" data-set="tr${k}" data-photo="${tr.f}" style="--r:${(k % 3 - 1) * 2.2}deg">
+      <div class="stamp" style="--sc:${tr.c};--sr:${(k * 37) % 40 - 20}deg"><div class="stamp-in"><div>№ ${pad(k + 1)}<b>${mon}</b>${yr}</div></div></div>
+      <div class="pic"><img ${pic(tr.f, true)} alt="${tr.t}"></div>
+      <figcaption><div class="no">GETAWAY ${pad(k + 1)}</div><h4>${tr.t}</h4><div class="when">${tr.d}</div><p>${tr.p}</p><div class="cnt">${tr.photos.length} photos →</div></figcaption>
+    </figure>`;
+  }).join("");
+  // dots on the journey map
+  const NS = "http://www.w3.org/2000/svg", g = $("#tripDots");
+  C.trips.forEach((tr, k) => {
+    const [x, y] = tr.xy, el = document.createElementNS(NS, "g");
+    el.setAttribute("class", "tdot"); el.setAttribute("data-pin", ""); el.dataset.set = "tr" + k; el.dataset.photo = tr.f;
+    el.innerHTML = `<title>${tr.t} · ${tr.d}</title><circle class="halo" cx="${x}" cy="${y}" r="5"/><circle class="core" cx="${x}" cy="${y}" r="4.5"/>` +
+      (tr.lab ? `<text class="t" x="${x + tr.lab[0]}" y="${y + tr.lab[1]}" text-anchor="${tr.lab[2]}">${tr.t.replace("&", "&amp;")}</text>` : "");
+    g.appendChild(el);
+  });
+})();
+
+/* ================= RIDES ================= */
+(() => {
+  const glow = ["var(--amber)", "var(--neon)", "var(--cyan)", "#c9a0ff"];
+  const fill = (host, list, off) => list.forEach((f, i) => {
+    const fig = document.createElement("figure"); fig.className = "ride"; fig.dataset.photo = f;
+    fig.style.setProperty("--c", glow[(i + off) % glow.length]);
+    fig.style.setProperty("--r", (i % 2 ? 3 : -3) + "deg");
+    fig.innerHTML = `<img ${pic(f, true)} alt="${CAPS[f].c}"><figcaption>${CAPS[f].c}</figcaption>`;
+    host.appendChild(fig);
+  });
+  $("#ridesMysore").dataset.set = "mysore"; $("#ridesPune").dataset.set = "pune";
+  fill($("#ridesMysore"), C.rides.mysore, 0); fill($("#ridesPune"), C.rides.pune, 1);
+})();
+
+/* ================= GRACE ================= */
+(() => {
+  const tr = $("#hTrack");
+  C.grace.forEach((g, i) => {
+    const f = document.createElement("figure"); f.className = "h-card"; f.dataset.photo = g.f;
+    f.innerHTML = `<img ${pic(g.f)} alt="${g.c}"><figcaption><div class="num">${pad(i + 1)} / ${pad(C.grace.length)}</div><div class="cap">${g.c}</div></figcaption>`;
+    tr.appendChild(f);
+  });
+  const o = document.createElement("div"); o.className = "h-outro gold-text"; o.textContent = "Simply stunning, always."; tr.appendChild(o);
+})();
+
+/* ================= BIRTHDAYS ================= */
+$("#bdayGrid").innerHTML = C.birthdays.map(b => `
+  <div class="bday">
+    <div class="badge">${b.n}<small>BIRTHDAY</small></div>
+    ${b.bangalore ? `<div class="pic ph-wrap">${placeholder("Our new city")}</div>` : `<div class="pic" data-photo="${b.f}"><img ${pic(b.f, true)} alt="Birthday ${b.y}"></div>`}
+    <div class="lbl"><b>${b.y} · ${b.city}</b><small>${b.bangalore ? "today, in our new home" : "3 December"}</small></div>
+  </div>`).join("");
+
+/* ================= 3D CAROUSEL ================= */
+(() => {
+  const stage = $("#stage"), list = C.carousel, half = Math.ceil(list.length / 2);
+  const rings = [list.slice(0, half), list.slice(half)].map((arr, ri) => {
+    const r = document.createElement("div"); r.className = "ring3d"; stage.appendChild(r);
+    const cards = arr.map(f => { const c = document.createElement("div"); c.className = "card3d"; c.dataset.photo = f; c.innerHTML = `<img ${pic(f, true)} alt="" draggable="false">`; r.appendChild(c); return c; });
+    return { el: r, cards, dir: ri ? -1 : 1 };
+  });
+  let w, h, R, yOff, angle = 0, vel = .12, base = .12, drag = false, lastX = 0, moved = 0, visible = true;
+  function layout() {
+    const small = innerWidth < 760;
+    w = small ? 104 : 160; h = w * 1.36; yOff = small ? 112 : 168;
+    R = Math.round((w * 1.12 * half) / (2 * Math.PI));
+    rings.forEach(rg => rg.cards.forEach((c, i) => {
+      c.style.width = w + "px"; c.style.height = h + "px";
+      c.dataset.a = (i / rg.cards.length) * 360;
+      c.style.transform = `translate(-50%,-50%) rotateY(${c.dataset.a}deg) translateZ(${R}px)`;
+    }));
+  }
+  new IntersectionObserver(([en]) => (visible = en.isIntersecting)).observe(stage);
+  function frame() {
+    requestAnimationFrame(frame);
+    if (!visible) return;
+    if (!drag) vel += (base - vel) * .03;
+    angle += vel;
+    rings.forEach((rg, ri) => {
+      const a = angle * rg.dir + ri * 13;
+      rg.el.style.transform = `translateY(${ri ? yOff : -yOff}px) rotateX(-8deg) rotateY(${a}deg)`;
+      rg.cards.forEach(c => { const k = Math.cos(((+c.dataset.a + a) * Math.PI) / 180); c.style.opacity = (.25 + .75 * (k + 1) / 2).toFixed(2); });
+    });
+  }
+  stage.addEventListener("pointerdown", e => { drag = true; lastX = e.clientX; moved = 0; });
+  addEventListener("pointermove", e => { if (!drag) return; const dx = e.clientX - lastX; lastX = e.clientX; moved += Math.abs(dx); vel = dx * .25; });
+  addEventListener("pointerup", e => {
+    if (!drag) return; drag = false;
+    if (moved < 6) { const t = document.elementsFromPoint(e.clientX, e.clientY).find(n => n.classList && n.classList.contains("card3d")); if (t) LB.open(t.dataset.photo); }
+  });
+  addEventListener("pointercancel", () => (drag = false));
+  addEventListener("resize", layout); layout(); requestAnimationFrame(frame);
+})();
+
+/* ================= CAKE ================= */
+(() => {
+  $$("[data-drip]").forEach(svg => {
+    const W = +svg.getAttribute("viewBox").split(" ")[2], col = svg.dataset.drip;
+    let d = `M0 0 H${W} V8 `, x = W;
+    while (x > 0) { const w = rand(12, 22), dep = rand(10, 34), nx = Math.max(0, x - w); d += `L${x} 8 C ${x} ${dep}, ${nx + w * .5 + 3} ${dep + 4}, ${nx + w * .5} ${dep} S ${nx} 8 ${nx} 8 `; x = nx - rand(2, 8); }
+    svg.innerHTML = `<path d="${d}L0 8 Z" fill="${col}"/>`;
+  });
+  const candles = $$(".candle");
+  let out = false, stream, raf;
+  function blowOut() {
+    if (out) return; out = true;
+    candles.forEach((c, k) => setTimeout(() => {
+      c.classList.add("out");
+      for (let i = 0; i < 6; i++) { const s = document.createElement("span"); s.className = "smoke"; s.style.setProperty("--dx", rand(-30, 30) + "px"); s.style.animationDelay = i * .12 + "s"; c.appendChild(s); setTimeout(() => s.remove(), 3200); }
+    }, k * 180));
+    $("#cake").classList.add("out"); stopMic();
+    setTimeout(() => {
+      Music.fanfare(); cannons(3500); burst(.5, .45, 220); FX.salvo(12, 3000); FX.setAuto(.05);
+      setTimeout(() => FX.setAuto(0), 7000);
+      if (HAS_GSAP) gsap.fromTo("#wishMsg", { opacity: 0, y: 40, scale: .8 }, { opacity: 1, y: 0, scale: 1, duration: 1.4, ease: "elastic.out(1,.6)" });
+      else $("#wishMsg").style.opacity = 1;
+      $("#blowBtn").textContent = "↺ Light them again";
+    }, 500);
+  }
+  function relight() { out = false; candles.forEach(c => c.classList.remove("out")); $("#cake").classList.remove("out"); $("#wishMsg").style.opacity = 0; $("#blowBtn").textContent = "Tap to blow"; }
+  candles.forEach(c => c.addEventListener("click", e => { e.stopPropagation(); blowOut(); }));
+  $("#blowBtn").addEventListener("click", e => { e.stopPropagation(); out ? relight() : blowOut(); });
+  function stopMic() { if (stream) stream.getTracks().forEach(t => t.stop()); stream = null; cancelAnimationFrame(raf); $("#micMeter").style.opacity = 0; }
+  $("#micBtn").addEventListener("click", async e => {
+    e.stopPropagation(); if (out) relight();
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const ac = new (window.AudioContext || window.webkitAudioContext)();
+      const an = ac.createAnalyser(); an.fftSize = 512; ac.createMediaStreamSource(stream).connect(an);
+      const data = new Uint8Array(an.fftSize); let loud = 0;
+      $("#micMeter").style.opacity = 1; $("#micBtn").textContent = "🎤 Listening… blow!";
+      (function listen() {
+        an.getByteTimeDomainData(data);
+        let sum = 0; for (const v of data) sum += ((v - 128) / 128) ** 2;
+        const rms = Math.sqrt(sum / data.length);
+        $("#micMeter i").style.width = Math.min(100, rms * 400) + "%";
+        loud = rms > .16 ? loud + 1 : Math.max(0, loud - 1);
+        if (loud > 8) { blowOut(); ac.close(); $("#micBtn").textContent = "🎤 Blow with mic"; return; }
+        raf = requestAnimationFrame(listen);
+      })();
+    } catch (err) { $("#micBtn").textContent = "Mic unavailable, tap the candles"; }
+  });
+})();
+
+/* ================= LIGHTBOX ================= */
+const LB = (() => {
+  const box = $("#lb"), im = $("img", box), cap = $("figcaption", box);
+  let i = 0, list = ALL;
+  function show() { const f = list[i], p = CAPS[f]; im.removeAttribute("src"); Photos.url(f).then(u => { if (list[i] === f) im.src = u; }); [1, -1].forEach(d => Photos.url(list[(i + d + list.length) % list.length]));  cap.innerHTML = `<small>${p.d || ""}</small>${p.c || ""}`; if (HAS_GSAP) gsap.fromTo(im, { opacity: 0, scale: .94 }, { opacity: 1, scale: 1, duration: .5, ease: "power3.out" }); }
+  function open(f, set) { list = set && set.includes(f) ? set : ALL; i = list.indexOf(f); if (i < 0) return; box.classList.add("open"); show(); }
+  function close() { box.classList.remove("open"); }
+  const go = d => { i = (i + d + list.length) % list.length; show(); };
+  $(".lb-close", box).onclick = close; $(".lb-prev", box).onclick = e => { e.stopPropagation(); go(-1); }; $(".lb-next", box).onclick = e => { e.stopPropagation(); go(1); };
+  box.addEventListener("click", e => { if (e.target === box || e.target.tagName === "FIGURE") close(); });
+  addEventListener("keydown", e => { if (!box.classList.contains("open")) return; if (e.key === "Escape") close(); if (e.key === "ArrowRight") go(1); if (e.key === "ArrowLeft") go(-1); });
+  let sx = 0; box.addEventListener("touchstart", e => (sx = e.touches[0].clientX), { passive: true });
+  box.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1); });
+  document.addEventListener("click", e => {
+    const t = e.target.closest("[data-photo]");
+    if (t && !t.classList.contains("card3d")) { e.stopPropagation(); const sEl = t.closest("[data-set]"); open(t.dataset.photo, sEl && SETS[sEl.dataset.set]); }
+  }, true);
+  return { open };
+})();
+
+/* ================= CURSOR SPARKLES + CLICK HEARTS ================= */
+if (!TOUCH && !REDUCED) {
+  let lt = 0;
+  addEventListener("pointermove", e => {
+    const t = performance.now(); if (t - lt < 45) return; lt = t;
+    const s = document.createElement("span"); s.className = "cursor-spark"; s.textContent = Math.random() < .5 ? "✦" : "✧";
+    s.style.left = e.clientX - 6 + "px"; s.style.top = e.clientY - 8 + "px";
+    s.style.setProperty("--dx", rand(-30, 30) + "px"); s.style.setProperty("--dy", rand(10, 50) + "px"); s.style.fontSize = rand(9, 17) + "px";
+    document.body.appendChild(s); setTimeout(() => s.remove(), 900);
+  });
+}
+document.addEventListener("click", e => {
+  if (!confettiOK || $("#gate") || e.target.closest("button,.stage,#lb,.trip,.candle,[data-photo]")) return;
+  confetti({ particleCount: 18, spread: 70, startVelocity: 20, origin: { x: e.clientX / innerWidth, y: e.clientY / innerHeight }, shapes: heartShape ? [heartShape] : undefined, colors: ["#a3173a", "#f2a7bf", "#f0cf7a"], scalar: heartShape ? 1.3 : 1, zIndex: 110 });
+});
+
+/* ================= BUTTONS ================= */
+document.addEventListener("visibilitychange", () => { if (Music.on) Music.pause(document.hidden); });
+$("#music").addEventListener("click", e => { e.stopPropagation(); const on = Music.toggle(); $("#music").classList.toggle("muted", !on); });
+$("#again").addEventListener("click", e => { e.stopPropagation(); Music.fanfare(); cannons(3000); burst(.5, .4, 200); FX.salvo(14, 3500); });
+
+/* ================= HERO TILT ================= */
+if (!TOUCH) {
+  const arch = $("#arch"), por = $("#portrait");
+  addEventListener("pointermove", e => {
+    const b = por.getBoundingClientRect(); if (b.bottom < 0) return;
+    const x = (e.clientX - (b.left + b.width / 2)) / innerWidth, y = (e.clientY - (b.top + b.height / 2)) / innerHeight;
+    arch.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 12}deg)`;
+  });
+}
+
+const hb = $("#hb");
+hb.innerHTML = hb.textContent.split(" ").map(w => `<span class="wd">${[...w].map(ch => `<span class="ch gold-text">${ch}</span>`).join("")}</span>`).join(" ");
+
+/* ================= SCROLL ANIMATIONS ================= */
+function initScroll() {
+  if (!HAS_GSAP || !window.ScrollTrigger) { $$(".tl-fill").forEach(f => (f.style.transform = "scaleY(1)")); $("#hTrack").parentElement.style.overflowX = "auto"; return; }
+  gsap.to("#progress", { scaleX: 1, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: .3 } });
+  $$(".reveal").forEach(el => gsap.from(el, { y: 50, opacity: 0, duration: 1.1, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 88%" } }));
+
+  // journey map: draw the route and move the heart as you scroll
+  const route = $("#route"), len = route.getTotalLength(), mk = $("#marker");
+  route.style.strokeDasharray = len;
+  const place = p => { const pt = route.getPointAtLength(len * p); mk.setAttribute("transform", `translate(${pt.x},${pt.y})`); route.style.strokeDashoffset = len * (1 - p); };
+  place(0);
+  ScrollTrigger.create({ trigger: "#map", start: "top 75%", end: "bottom 45%", scrub: 1, onUpdate: s => place(s.progress) });
+  gsap.from("#map [data-pin]", { opacity: 0, duration: .6, stagger: .04, ease: "power2.out", scrollTrigger: { trigger: "#map", start: "top 75%" } });
+
+  // chapters
+  $$(".timeline").forEach(tlEl => gsap.fromTo($(".tl-fill", tlEl), { scaleY: 0 }, { scaleY: 1, ease: "none", scrollTrigger: { trigger: tlEl, start: "top 60%", end: "bottom 60%", scrub: true } }));
+  $$(".tl-city").forEach(c => gsap.from($(".inner", c).children, { opacity: 0, y: 40, stagger: .15, duration: 1.2, ease: "power3.out", scrollTrigger: { trigger: c, start: "top 82%" } }));
+  $$(".tl-item").forEach(it => {
+    const side = innerWidth < 760 ? 1 : it.classList.contains("left") ? -1 : 1;
+    const tl = gsap.timeline({ scrollTrigger: { trigger: it, start: "top 78%" } });
+    tl.from($(".tl-photo", it), { x: 120 * side, rotate: 8 * side, opacity: 0, duration: 1.2, ease: "power3.out" });
+    const ins = $(".tl-inset", it); if (ins) tl.from(ins, { y: 60, opacity: 0, scale: .6, duration: .9, ease: "back.out(1.7)" }, "-=.6");
+    tl.from($(".tl-text", it).children, { y: 30, opacity: 0, stagger: .1, duration: .8, ease: "power3.out" }, "-=.9")
+      .from($(".tl-dot", it), { scale: 0, duration: .6, ease: "back.out(3)" }, 0);
+  });
+
+  // wedding
+  gsap.from("#toran i", { scaleY: 0, stagger: .04, duration: 1, ease: "bounce.out", scrollTrigger: { trigger: "#wedding", start: "top 70%" } });
+  ScrollTrigger.create({ trigger: "#wedding", start: "top 45%", once: true, onEnter: () => { petalShower(); FX.salvo(5, 1500); } });
+
+  // adventures: postcards fly in row by row, then the stamps thunk down
+  gsap.set(".trip", { opacity: 0, y: 90 });
+  ScrollTrigger.batch(".trip", { start: "top 88%", once: true, onEnter: batch => {
+    gsap.to(batch, { opacity: 1, y: 0, stagger: .12, duration: 1, ease: "power3.out", clearProps: "transform" });
+    gsap.fromTo(batch.map(b => $(".stamp", b)), { scale: 2.6, opacity: 0 }, { scale: 1, opacity: 1, stagger: .12, delay: .5, duration: .5, ease: "back.out(2.5)" });
+  } });
+
+  // rides
+  gsap.from(".ride", { y: 80, opacity: 0, stagger: .08, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".rides-grid", start: "top 80%" } });
+
+  // banner
+  gsap.fromTo("#banner1 img", { yPercent: -8 }, { yPercent: 8, ease: "none", scrollTrigger: { trigger: "#banner1", start: "top bottom", end: "bottom top", scrub: true } });
+  const q = $("#quote1"); q.innerHTML = q.textContent.split(" ").map(w => `<span class="w">${w}</span>`).join(" ");
+  gsap.from("#quote1 .w", { opacity: 0, y: 30, filter: "blur(8px)", stagger: .07, duration: 1, ease: "power2.out", scrollTrigger: { trigger: "#banner1", start: "top 55%" } });
+
+  // horizontal grace
+  const track = $("#hTrack"), dist = () => Math.max(0, track.scrollWidth - innerWidth);
+  gsap.to(track, { x: () => -dist(), ease: "none", scrollTrigger: { trigger: "#grace", pin: true, scrub: 1, end: () => "+=" + dist(), invalidateOnRefresh: true } });
+
+  // birthdays
+  gsap.from(".bday", { y: 120, opacity: 0, rotate: 0, stagger: .2, duration: 1.2, ease: "back.out(1.4)", scrollTrigger: { trigger: "#bdayGrid", start: "top 80%" } });
+
+  ScrollTrigger.create({ trigger: "#orbit", start: "top 75%", once: true, onEnter: () => $$(".tick").forEach((t, i) => setTimeout(() => t.classList.add("on"), i * 70)) });
+  gsap.from("#cakeWrap", { scale: .6, opacity: 0, duration: 1.3, ease: "elastic.out(1,.7)", scrollTrigger: { trigger: "#cakeWrap", start: "top 85%" } });
+
+  ScrollTrigger.create({ trigger: "#hero", start: "top top", end: "bottom 30%", onLeave: () => FX.setAuto(0), onEnterBack: () => FX.setAuto(.018) });
+  ScrollTrigger.create({ trigger: "#finale", start: "top 60%", onEnter: () => { FX.setAuto(.03); cannons(1500); }, onLeaveBack: () => FX.setAuto(0) });
+  ScrollTrigger.create({ trigger: "#bdays", start: "top 60%", once: true, onEnter: () => { if (heartShape && confettiOK) confetti({ particleCount: 40, spread: 160, origin: { x: .5, y: .5 }, shapes: [heartShape], colors: ["#a3173a", "#f2a7bf"], scalar: 2, zIndex: 110 }); } });
+  addEventListener("load", () => ScrollTrigger.refresh());
+}
+
+/* ================= HERO INTRO ================= */
+function heroIntro() {
+  FX.salvo(7, 2200); FX.setAuto(.018);
+  setTimeout(() => cannons(2200), 300);
+  if (!HAS_GSAP) return;
+  gsap.timeline({ defaults: { ease: "power3.out" } })
+    .from(".hero-dates", { opacity: 0, y: 20, duration: .8 })
+    .from("#hb .ch", { opacity: 0, y: 70, rotateX: -90, stagger: .05, duration: .9, ease: "back.out(2)" }, "-=.4")
+    .fromTo("#heroName", { clipPath: "inset(-30% 100% -30% -10%)" }, { clipPath: "inset(-30% -10% -30% -10%)", duration: 2.2, ease: "power2.inOut", clearProps: "clipPath" }, "-=.4")
+    .from("#ageNum", { scale: 0, rotate: -30, opacity: 0, duration: 1.2, ease: "elastic.out(1,.5)" }, "-=1.2")
+    .from("#ageLabel", { opacity: 0, x: -20, duration: .8 }, "-=.8")
+    .from("#status", { opacity: 0, y: 20, duration: .8 }, "-=.5")
+    .from("#portrait", { opacity: 0, scale: .7, rotate: -6, duration: 1.6, ease: "expo.out" }, .3)
+    .from(".scroll-cue", { opacity: 0, duration: 1 }, "-=.3");
+}
+
+/* ================= GATE ================= */
+let opened = false;
+function openGate() {
+  if (opened) return; opened = true;
+  Music.start(); $("#music").classList.add("show");
+  const gate = $("#gate");
+  const finish = () => { gate.remove(); document.body.classList.remove("locked"); if (window.ScrollTrigger) ScrollTrigger.refresh(); };
+  if (!HAS_GSAP) { finish(); heroIntro(); return; }
+  gsap.timeline()
+    .to(".env-seal", { scale: 1.3, duration: .2 }).to(".env-seal", { scale: 0, rotate: 90, opacity: 0, duration: .35, ease: "back.in(2)" })
+    .set(".envelope", { animation: "none" }, "<")
+    .to(".env-flap", { rotateX: 180, duration: .7, ease: "power2.inOut" })
+    .set(".env-flap", { zIndex: 0 })
+    .to(".env-letter", { y: "-62%", duration: .8, ease: "power3.out" })
+    .add(() => burst(.5, .45, 140))
+    .to(".env-letter", { scale: 1.15, duration: .4 })
+    .to("#gate", { opacity: 0, scale: 1.25, filter: "blur(10px)", duration: 1, ease: "power2.in" }, "+=.35")
+    .add(() => { finish(); heroIntro(); });
+}
+$("#envelope").addEventListener("click", openGate);
+$("#envelope").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openGate(); } });
+
+Photos.watch();
+initScroll();
+})();
+</script>
+</body>
+</html>

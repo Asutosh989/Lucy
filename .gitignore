@@ -1,0 +1,14 @@
+# Only the website (with its encrypted photos) and its tools go to GitHub.
+
+# Personal photos: never upload
+original-photos/
+final-photos/
+
+# Mac clutter
+.DS_Store
+
+# Safety net: ignore everything except the site and tools folders
+/*
+!/site/
+!/tools/
+!/.gitignore
