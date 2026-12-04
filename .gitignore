@@ -7,8 +7,9 @@ final-photos/
 # Mac clutter
 .DS_Store
 
-# Safety net: ignore everything except the site and tools folders
+# Safety net: ignore everything except the site, tools and workflow folders
 /*
 !/site/
 !/tools/
+!/.github/
 !/.gitignore
